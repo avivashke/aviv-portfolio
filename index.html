@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aviv Ashkenazi — Technical Product & Operations Lead · Full-Stack & AI Builder</title>
+    <meta
+      name="description"
+      content="Interactive CV & Engineering Portfolio of Aviv Ashkenazi — Business & Product Operations Lead and Full-Stack / Cloudflare Edge & AI Systems Builder."
+    />
+    <meta property="og:title" content="Aviv Ashkenazi — Portfolio & Interactive CV" />
+    <meta
+      property="og:description"
+      content="Technical Product & Operations Leader building production AI agents, CRM platforms, marketplaces, and edge applications on Cloudflare."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const dark = stored ? stored === 'dark' : prefersDark || true;
+        document.documentElement.classList.toggle('dark', dark);
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-500/20 selection:text-amber-300 dark:bg-[#080B12] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
