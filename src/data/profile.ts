@@ -43,10 +43,10 @@ export interface LeadershipPillar {
 export const PROFILE = {
   name: 'Aviv Ashkenazi',
   initials: 'AA',
-  headline: 'Technical Product & Operations Lead · B2B Growth, R&D Agenda & AI Systems',
-  shortTitle: 'Product Ops · B2B Sales & Delivery · Full-Stack AI',
+  headline: 'Technical Product & Operations Lead · B2B Growth, R&D Agenda & AI-Native Delivery',
+  shortTitle: 'Product Ops · B2B Growth · Technical Diagnostics',
   location: 'Tel Aviv, Israel · Open to Global Remote',
-  availability: 'Open to Product Ops, Product Management, Solutions Engineering & B2B Growth Roles',
+  availability: 'Open to Product Ops, Product Management, Solutions Engineering & Technical Delivery Roles',
   email: 'avivashke95@gmail.com',
   phone: '+972-58-673-5953',
   phoneHref: 'tel:+972586735953',
@@ -54,12 +54,12 @@ export const PROFILE = {
   githubHandle: '@avivashke',
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   summary:
-    'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and hands-on engineering. At ClaimAI, I act as a trusted operational partner to the CEO—owning the engineering priority queue, defining feature specs from customer & UX insights, leading commercial negotiations and enterprise integrations, managing customer relationships and retention, and shipping the company’s internal CRM and AI systems.',
+    'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and deep technical fluency. Grounded in a real coding and systems background, I fluently read and navigate production codebases, troubleshoot complex issues directly through system logs and SQL databases, and leverage modern AI-assisted workflows to architect, launch, and continuously maintain end-to-end cloud applications.',
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
-    { value: '8', label: 'Shipped Repositories', detail: '6 Live Apps on Cloudflare Edge' },
-    { value: '4', label: 'Spoken Languages', detail: 'Hebrew, English, Spanish & Arabic' },
+    { value: '8', label: 'End-to-End Live Apps', detail: 'AI-Assisted Delivery · 6 Live on Cloudflare' },
+    { value: 'DB+Logs', label: 'Hands-On Diagnostics', detail: 'Code Reading, SQL, Kibana & Grafana' },
   ],
   languages: [
     { name: 'Hebrew', level: 'Native', pct: 100 },
@@ -121,13 +121,13 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
     ],
   },
   {
-    title: 'Customer Relationships & Shipped Tech',
-    subtitle: 'Long-term retention backed by hands-on engineering',
+    title: 'Technical Fluency, Diagnostics & AI-Assisted Delivery',
+    subtitle: 'Reading code, debugging logs & DBs, and shipping end-to-end apps',
     accent: 'indigo',
     points: [
-      'Own full end-to-end B2B customer lifecycles—onboarding, Tier-2/3 technical triage, and retention team management',
-      'Architect internal CRM, HubSpot/RevOps pipelines, and SQL/Kibana/Grafana analytics dashboards',
-      'Build and ship production TypeScript, React, Next.js, and Cloudflare AI systems myself',
+      'Grounded coding & systems background—fluently read, review, and reason about production codebases and APIs',
+      'Investigate real production incidents directly via application/server logs (Kibana, Grafana) and SQL database queries',
+      'Leverage modern AI-assisted engineering workflows to architect, deploy, and continuously maintain full end-to-end applications',
     ],
   },
 ];
@@ -363,14 +363,14 @@ export const EXPERIENCE: ExperienceItem[] = [
           'Lead B2B discovery meetings, technical pre-sales demos, commercial negotiations, pricing/terms alignment, growth email campaigns, and billing & collections to grow and protect revenue.',
       },
       {
-        label: 'End-to-End Customer Relationships & Retention',
+        label: 'Customer Relationships & Log/DB Troubleshooting',
         detail:
-          'Own the full client lifecycle—coordinating enterprise IT & cybersecurity integration reviews, hands-on onboarding, Tier-2/3 technical triage, proactive feature rollouts, and training/managing the retention team.',
+          'Own the full client lifecycle—coordinating enterprise IT & cybersecurity integration reviews, hands-on onboarding, diagnosing issues directly via production logs and SQL databases, proactive feature rollouts, and training/managing the retention team.',
       },
       {
-        label: 'Internal CRM & RevOps Automation Engineering',
+        label: 'Internal CRM & AI-Assisted App Delivery',
         detail:
-          'Architected and shipped ClaimAI’s smart internal CRM & delivery control center (ClaimAI Control Center) alongside HubSpot/RevOps workflows unifying sales, onboarding, and engineering delivery.',
+          'Architected, shipped, and continuously maintain ClaimAI’s smart internal CRM & delivery control center (ClaimAI Control Center) alongside HubSpot/RevOps workflows unifying sales, onboarding, and R&D delivery.',
       },
     ],
   },
@@ -477,20 +477,20 @@ export const SKILL_GROUPS = [
     ],
   },
   {
-    track: 'Engineering, Data & Cloudflare Edge AI',
+    track: 'Technical Fluency, Diagnostics & AI-Assisted Delivery',
     accent: 'sky',
     categories: [
       {
-        title: 'Languages & Frameworks',
-        items: ['TypeScript', 'JavaScript (ES2024)', 'React 19', 'Next.js 15', 'Hono', 'Node.js', 'SQL', 'Bash', 'Tailwind CSS'],
+        title: 'Code Comprehension & Systems Foundation',
+        items: ['Reading & Auditing Production Code', 'TypeScript / JavaScript', 'React & Next.js', 'REST APIs & Webhooks', 'SQL Queries & Schema Analysis', 'Linux & Bash Scripting', 'Asterisk VoIP'],
       },
       {
-        title: 'Cloudflare Edge & AI Systems',
-        items: ['Cloudflare Workers', 'Cloudflare Pages', 'D1 (Edge SQL)', 'R2 Storage', 'KV', 'Durable Objects', 'Workers AI', 'Conversational AI Bots', 'WebLLM / Free LLM Routing'],
+        title: 'Log, Database & Incident Troubleshooting',
+        items: ['Production Log Inspection', 'SQL Root-Cause Analysis', 'Kibana & Grafana', 'MySQL / SQLite / D1', 'IndexedDB (Dexie)', 'JasperReports', 'Tier-2/3 Technical Escalation'],
       },
       {
-        title: 'Data, Infra & Quality',
-        items: ['MySQL / SQLite', 'Prisma / Sequelize', 'IndexedDB (Dexie)', 'APIs & Webhooks', 'Docker', 'Linux & Asterisk VoIP', 'WebRTC', 'Playwright E2E & Vitest'],
+        title: 'AI-Assisted End-to-End App Delivery',
+        items: ['Spec-to-Production AI Workflows', 'Ongoing Iteration & Maintenance', 'Cloudflare Workers & Pages', 'Cloudflare D1 / R2 / KV / AI', 'Conversational AI Bots', 'Docker', 'Playwright & Vitest Verification'],
       },
     ],
   },

@@ -227,7 +227,7 @@ export default function App() {
             </div>
             <div className="mt-4 flex items-center gap-2 rounded-full border border-slate-200 bg-white/90 px-3.5 py-1.5 font-mono text-xs text-slate-600 shadow-sm dark:border-slate-800 dark:bg-slate-900/90 dark:text-slate-300">
               <Terminal className="h-3.5 w-3.5 text-amber-500" />
-              <span>Cloudflare Edge · AI · B2B Ops</span>
+              <span>Product Ops · Logs &amp; SQL · AI Delivery</span>
             </div>
           </div>
         </section>
@@ -311,14 +311,15 @@ export default function App() {
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <div className="font-mono text-xs font-semibold uppercase tracking-widest text-amber-600 dark:text-amber-400">
-                Selected Engineering Work
+                End-to-End Shipped Apps (AI-Assisted Delivery)
               </div>
               <h2 className="mt-1.5 text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
-                Production Applications & Open Repositories
+                Production Applications &amp; Open Repositories
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
-                Every repository below is public, documented in English, and MIT-licensed. Six are
-                live right now on Cloudflare Workers & Pages—click any card for an architecture deep dive.
+                Architected, launched, and continuously updated end-to-end using my coding foundation and
+                modern AI-assisted development workflows. All 8 repositories are public and MIT-licensed,
+                with 6 live right now on Cloudflare—click any card for an architecture deep dive.
               </p>
             </div>
           </div>
@@ -659,11 +660,11 @@ export default function App() {
               Let’s Connect
             </div>
             <h2 className="mt-2 text-3xl font-bold tracking-tight">
-              Looking for a leader who owns product specs, R&amp;D priorities, client growth, and shipped code?
+              Looking for a technical leader who bridges executives, customers, logs &amp; databases, and live software?
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-300">
-              Reach out directly for Product Operations, Product Management, Solutions Engineering,
-              B2B Customer Lifecycle Leadership, or Full-Stack AI roles.
+              Reach out directly for Product Operations, Technical Product Management, Solutions Engineering,
+              B2B Customer Lifecycle Leadership, or Technical Delivery roles.
             </p>
           </div>
 
