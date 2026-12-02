@@ -33,29 +33,36 @@ export interface ExperienceItem {
   bullets: { label: string; detail: string }[];
 }
 
+export interface LeadershipPillar {
+  title: string;
+  subtitle: string;
+  points: string[];
+  accent: 'amber' | 'sky' | 'emerald' | 'indigo';
+}
+
 export const PROFILE = {
   name: 'Aviv Ashkenazi',
   initials: 'AA',
-  headline: 'Technical Product & Operations Lead · Full-Stack & AI Systems Builder',
-  shortTitle: 'Business & Product Operations · Full-Stack & Cloudflare Edge',
-  location: 'Israel · Open to Global Remote',
-  availability: 'Open to Senior Product Ops, Solutions Engineering & Full-Stack AI Roles',
+  headline: 'Technical Product & Operations Lead · B2B Growth, R&D Agenda & AI Systems',
+  shortTitle: 'Product Ops · B2B Sales & Delivery · Full-Stack AI',
+  location: 'Tel Aviv, Israel · Open to Global Remote',
+  availability: 'Open to Product Ops, Product Management, Solutions Engineering & B2B Growth Roles',
   email: 'avivashke95@gmail.com',
-  phone: '058-673-5953',
+  phone: '+972-58-673-5953',
   phoneHref: 'tel:+972586735953',
   github: 'https://github.com/avivashke',
   githubHandle: '@avivashke',
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   summary:
-    'Business-oriented technical leader who bridges end-to-end B2B customer operations with hands-on full-stack and AI engineering. At ClaimAI, I own the entire customer lifecycle—from discovery and negotiation to delivery, retention, and executive partnering—while architecting and shipping the company’s internal CRM and automation platform. Across 8 production repositories, I build zero-cost edge applications, privacy-first AI agents, and resilient web systems on TypeScript, React, Next.js, and Cloudflare.',
+    'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and hands-on engineering. At ClaimAI, I act as a trusted operational partner to the CEO—owning the engineering priority queue, defining feature specs from customer & UX insights, leading commercial negotiations and enterprise integrations, managing customer relationships and retention, and shipping the company’s internal CRM and AI systems.',
   metrics: [
-    { value: '8', label: 'Production Repositories', detail: 'TypeScript, React, Next.js & Edge' },
-    { value: '6', label: 'Live Cloudflare Apps', detail: 'Workers, Pages, D1, R2, KV & AI' },
+    { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
+    { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
+    { value: '8', label: 'Shipped Repositories', detail: '6 Live Apps on Cloudflare Edge' },
     { value: '4', label: 'Spoken Languages', detail: 'Hebrew, English, Spanish & Arabic' },
-    { value: 'E2E', label: 'B2B + Code Ownership', detail: 'From Discovery to Deployed Software' },
   ],
   languages: [
-    { name: 'Hebrew', level: 'Fluent / Native', pct: 100 },
+    { name: 'Hebrew', level: 'Native / Fluent', pct: 100 },
     { name: 'English', level: 'Fluent', pct: 96 },
     { name: 'Spanish', level: 'Fluent', pct: 94 },
     { name: 'Arabic', level: 'Upper Intermediate (B2)', pct: 74 },
@@ -68,9 +75,9 @@ export const PROFILE = {
       focus: 'SQL analytics, data modeling, BI reporting, and business decision systems',
     },
     {
-      title: 'System Administration',
-      institution: 'Bluetech',
-      status: 'Completed',
+      title: 'System Administration & Mainframe Training',
+      institution: 'Bluetech Education',
+      status: '2024',
       focus: 'Linux administration, networking, server diagnostics, and infrastructure operations',
     },
     {
@@ -81,6 +88,49 @@ export const PROFILE = {
     },
   ],
 };
+
+export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
+  {
+    title: 'Product Specification & R&D Agenda',
+    subtitle: 'Turning customer insights into prioritized engineering execution',
+    accent: 'amber',
+    points: [
+      'Author structured PRDs, feature specifications, and acceptance criteria from field feedback and UX behavior analysis',
+      'Own the development priority queue and sprint backlog—balancing business urgency with R&D delivery velocity',
+      'Lead release verification and proactive feature rollouts to maximize adoption',
+    ],
+  },
+  {
+    title: 'Executive Partnering & Alignment',
+    subtitle: 'Bridging CEO vision, enterprise clients, and engineering',
+    accent: 'sky',
+    points: [
+      'Serve as a trusted operational partner to the CEO on cross-functional strategy and execution',
+      'Translate commercial commitments and enterprise requirements directly into clear technical roadmaps',
+      'Coordinate security, IT, and integration reviews with client leadership and cybersecurity teams',
+    ],
+  },
+  {
+    title: 'B2B Sales & Client Acquisition',
+    subtitle: 'Driving revenue from first outreach through signed contracts',
+    accent: 'emerald',
+    points: [
+      'Independently prospect, pitch, and acquire new organizational clients and strategic partnerships',
+      'Lead B2B discovery meetings, live technical pre-sales demos, and solution scoping',
+      'Own commercial negotiations, pricing/terms alignment, billing, and collections',
+    ],
+  },
+  {
+    title: 'Customer Relationships & Shipped Tech',
+    subtitle: 'Long-term retention backed by hands-on engineering',
+    accent: 'indigo',
+    points: [
+      'Own full end-to-end B2B customer lifecycles—onboarding, Tier-2/3 technical triage, and retention team management',
+      'Architect internal CRM, HubSpot/RevOps pipelines, and SQL/Kibana/Grafana analytics dashboards',
+      'Build and ship production TypeScript, React, Next.js, and Cloudflare AI systems myself',
+    ],
+  },
+];
 
 export const PROJECTS: Project[] = [
   {
@@ -292,35 +342,35 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Business & Product Operations Lead',
     company: 'ClaimAI',
     period: '2026 – Present',
-    note: 'Outsourced engagement via Pisga Cyber',
+    note: 'Tel Aviv, Israel · Outsourced strategic engagement via Pisga Cyber',
     linkedProjectId: 'claimai-control-center',
     summary:
-      'End-to-end ownership of the B2B customer lifecycle, internal CRM & automation engineering, product prioritization, and executive partnering with the CEO.',
+      'Trusted operational partner to the CEO owning product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, and internal CRM architecture.',
     bullets: [
       {
-        label: 'Full Customer Lifecycle Ownership',
+        label: 'Product Specification & Development Agenda Ownership',
         detail:
-          'Own B2B discovery, commercial negotiation, implementation, onboarding, technical coordination, support, customer success, retention, and billing/collections.',
+          'Own the engineering priority queue and sprint backlog; conduct proactive UX and usage-behavior analysis to translate client needs into structured PRDs, feature specifications, and release priorities with R&D.',
       },
       {
-        label: 'Smart Internal CRM & Automation',
+        label: 'Executive Partnering',
         detail:
-          'Architected and built ClaimAI’s internal CRM & delivery control center (ClaimAI Control Center) with automated workflows spanning sales, onboarding, and retention.',
+          'Operate directly alongside the CEO as a trusted operational partner—aligning commercial goals, enterprise client commitments, and cross-functional engineering focus.',
       },
       {
-        label: 'Product Prioritization & Specification',
+        label: 'B2B Sales, Negotiation & Revenue Ownership',
         detail:
-          'Own the development priority backlog—translating customer feedback into structured product specs, coordinating with engineering, and shaping the roadmap.',
+          'Lead B2B discovery meetings, technical pre-sales demos, commercial negotiations, pricing/terms alignment, growth email campaigns, and billing & collections to grow and protect revenue.',
       },
       {
-        label: 'Technical Coordination & Support',
+        label: 'End-to-End Customer Relationships & Retention',
         detail:
-          'Lead technical support and defect triage; analyze root causes and drive issues to resolution alongside the engineering team.',
+          'Own the full client lifecycle—coordinating enterprise IT & cybersecurity integration reviews, hands-on onboarding, Tier-2/3 technical triage, proactive feature rollouts, and training/managing the retention team.',
       },
       {
-        label: 'Team Leadership & Executive Partnering',
+        label: 'Internal CRM & RevOps Automation Engineering',
         detail:
-          'Train and manage the customer retention team, coordinate business partnerships and technical integrations, and partner directly with the CEO on cross-functional execution.',
+          'Architected and shipped ClaimAI’s smart internal CRM & delivery control center (ClaimAI Control Center) alongside HubSpot/RevOps workflows unifying sales, onboarding, and engineering delivery.',
       },
     ],
   },
@@ -328,28 +378,29 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Programming & Systems Instructor · Business Development',
     company: 'Pisga Cyber',
     period: '2023 – Present',
+    note: 'Israel',
     summary:
-      'Delivering technical instruction in programming, web applications, and system administration while independently expanding client engagements and community initiatives.',
+      'Independently driving B2B client acquisition and community projects alongside delivering hands-on programming, web development, and systems instruction.',
     bullets: [
       {
-        label: 'Technical Curriculum Instruction',
+        label: 'Independent Client Acquisition & Business Development',
         detail:
-          'Instructed a government programming curriculum in schools covering software development, system administration, and modern web applications.',
+          'Prospected, pitched, and acquired new organizational clients and partnerships—leading end-to-end project delivery including Future Project, a university-preparation center for refugee high-school graduates in South Tel Aviv.',
       },
       {
-        label: 'Interactive Learning Systems',
+        label: 'Technical Curriculum & Systems Instruction',
         detail:
-          'Designed hands-on training materials and workshops translating complex technical concepts and system workflows into clear, practical exercises.',
+          'Instructed a government programming curriculum in schools covering software development, system administration, and web applications.',
       },
       {
-        label: 'Business Development & Social Impact',
+        label: 'Interactive Training & Enablement',
         detail:
-          'Independently recruited new clients and led projects including Future Project—a university-preparation center for refugee high-school graduates in South Tel Aviv.',
+          'Created custom interactive training materials that translate complex architectural concepts and system workflows into hands-on exercises.',
       },
       {
-        label: 'Outsourced Operations Leadership',
+        label: 'Embedded Operations Leadership',
         detail:
-          'Represent Pisga Cyber as an embedded Business & Product Operations Lead at ClaimAI.',
+          'Represent Pisga Cyber as an embedded Business & Product Operations Lead for ClaimAI.',
       },
     ],
   },
@@ -357,30 +408,50 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Technical Support Engineer',
     company: 'VoiceSpin',
     period: '2023 – 2024',
-    note: 'Concurrent with Pisga Cyber',
+    note: 'Tel Aviv, Israel · Concurrent with Pisga Cyber',
     linkedProjectId: 'vs-shifts',
     summary:
-      'Hands-on SQL diagnostics, Linux & Asterisk VoIP troubleshooting, custom BI reporting, and Bash workflow automation for B2B communications customers.',
+      'Tier-2/3 enterprise SQL & Linux/VoIP diagnostics, Kibana/Grafana monitoring, conversational AI bots, custom BI reporting, and B2B client onboarding.',
     bullets: [
       {
-        label: 'SQL & Incident Investigation',
+        label: 'Enterprise SQL & Incident Investigation',
         detail:
-          'Diagnosed complex application and data issues using SQL queries and deep log analysis.',
+          'Diagnosed complex Tier-2/3 technical and application incidents using SQL queries, deep log analysis, Kibana, and Grafana dashboards.',
       },
       {
-        label: 'Linux, Networking & VoIP PBX',
+        label: 'Linux, Networking & Asterisk VoIP PBX',
         detail:
-          'Troubleshot Linux production environments, network/communications incidents, and maintained Asterisk-based PBX infrastructure.',
+          'Troubleshot Linux production environments, network/communications bottlenecks, and maintained Asterisk-based VoIP PBX infrastructure.',
       },
       {
-        label: 'Analytics, Reporting & Automation',
+        label: 'AI Bots, BI Reporting & Bash Automation',
         detail:
-          'Built custom SQL customer reports in Grafana and JasperReports, and wrote Bash automation scripts to eliminate repetitive operational tasks.',
+          'Designed conversational AI bots, automated operational Bash scripts, built custom SQL/JasperReports customer dashboards, and created the VS Shifts scheduling app.',
       },
       {
-        label: 'Customer Demos & Onboarding',
+        label: 'B2B Technical Demos & Onboarding',
         detail:
-          'Delivered live technical demonstrations, system orientation, and onboarding for B2B accounts.',
+          'Delivered live architecture demos, technical orientation workshops, and onboarding for enterprise accounts.',
+      },
+    ],
+  },
+  {
+    role: 'Web Development & Digital Operations',
+    company: 'Four Beat Association',
+    period: '2022 – 2023',
+    note: 'Israel',
+    summary:
+      'Directed web development architecture, system infrastructure, application performance, and digital workflows for a social-impact enterprise.',
+    bullets: [
+      {
+        label: 'Web Architecture & Digital Presence',
+        detail:
+          'Led end-to-end web development, site performance optimization, and operational infrastructure for the organization’s digital footprint.',
+      },
+      {
+        label: 'Digital Operations & Workflow Management',
+        detail:
+          'Streamlined internal digital workflows and stakeholder operations to support organizational growth.',
       },
     ],
   },
@@ -388,7 +459,25 @@ export const EXPERIENCE: ExperienceItem[] = [
 
 export const SKILL_GROUPS = [
   {
-    track: 'Engineering & Edge Systems',
+    track: 'Product, Executive Ops & B2B Growth',
+    accent: 'amber',
+    categories: [
+      {
+        title: 'Product Specification & R&D Agenda',
+        items: ['PRD Authoring', 'Feature Characterization', 'Development Priority Queue', 'Sprint Backlog Ownership', 'UX & Usage Analytics', 'Roadmap Planning', 'Release Verification'],
+      },
+      {
+        title: 'Executive Partnering, Sales & Acquisition',
+        items: ['CEO Operational Partnering', 'B2B Pre-Sales & Demos', 'Commercial Negotiation', 'Deal Closing', 'Independent Client Acquisition', 'Strategic Partnerships', 'Billing & Collections'],
+      },
+      {
+        title: 'Customer Lifecycle & RevOps',
+        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Retention Team Leadership', 'HubSpot & Custom CRM', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
+      },
+    ],
+  },
+  {
+    track: 'Engineering, Data & Cloudflare Edge AI',
     accent: 'sky',
     categories: [
       {
@@ -396,30 +485,12 @@ export const SKILL_GROUPS = [
         items: ['TypeScript', 'JavaScript (ES2024)', 'React 19', 'Next.js 15', 'Hono', 'Node.js', 'SQL', 'Bash', 'Tailwind CSS'],
       },
       {
-        title: 'Cloudflare Edge & AI',
-        items: ['Cloudflare Workers', 'Cloudflare Pages', 'D1 (Edge SQL)', 'R2 Storage', 'KV', 'Durable Objects', 'Workers AI', 'WebLLM / Free LLM Routing'],
+        title: 'Cloudflare Edge & AI Systems',
+        items: ['Cloudflare Workers', 'Cloudflare Pages', 'D1 (Edge SQL)', 'R2 Storage', 'KV', 'Durable Objects', 'Workers AI', 'Conversational AI Bots', 'WebLLM / Free LLM Routing'],
       },
       {
         title: 'Data, Infra & Quality',
-        items: ['MySQL / SQLite', 'Prisma / Sequelize', 'IndexedDB (Dexie)', 'Docker', 'Linux & Asterisk VoIP', 'WebRTC', 'Playwright E2E', 'Vitest / Bun Test'],
-      },
-    ],
-  },
-  {
-    track: 'Product, Business & Operations',
-    accent: 'amber',
-    categories: [
-      {
-        title: 'B2B Lifecycle & Growth',
-        items: ['End-to-End Customer Lifecycle', 'B2B Sales & Negotiation', 'Implementation & Onboarding', 'Customer Success & Retention', 'Billing & Collections', 'Partnerships'],
-      },
-      {
-        title: 'Product & Delivery',
-        items: ['Roadmap & Backlog Prioritization', 'Feature Specification', 'Customer Experience (CX)', 'Defect Triage & Escalation', 'Technical Integrations', 'Executive Partnering'],
-      },
-      {
-        title: 'CRM, Automation & BI',
-        items: ['Custom CRM Architecture', 'Internal Process Automation', 'Monday.com', 'Grafana', 'JasperReports', 'Excel & SQL Reporting'],
+        items: ['MySQL / SQLite', 'Prisma / Sequelize', 'IndexedDB (Dexie)', 'APIs & Webhooks', 'Docker', 'Linux & Asterisk VoIP', 'WebRTC', 'Playwright E2E & Vitest'],
       },
     ],
   },

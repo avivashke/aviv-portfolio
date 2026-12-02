@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import {
   EXPERIENCE,
+  LEADERSHIP_PILLARS,
   PROFILE,
   PROJECTS,
   SKILL_GROUPS,
@@ -96,6 +97,9 @@ export default function App() {
           </a>
 
           <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex dark:text-slate-300">
+            <a href="#pillars" className="transition hover:text-slate-950 dark:hover:text-white">
+              Strengths
+            </a>
             <a href="#projects" className="transition hover:text-slate-950 dark:hover:text-white">
               Projects
             </a>
@@ -104,9 +108,6 @@ export default function App() {
             </a>
             <a href="#skills" className="transition hover:text-slate-950 dark:hover:text-white">
               Skills
-            </a>
-            <a href="#education" className="transition hover:text-slate-950 dark:hover:text-white">
-              Education
             </a>
             <a href="#contact" className="transition hover:text-slate-950 dark:hover:text-white">
               Contact
@@ -247,6 +248,62 @@ export default function App() {
               <div className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{m.detail}</div>
             </div>
           ))}
+        </section>
+
+        {/* CORE LEADERSHIP & EXECUTION PILLARS */}
+        <section id="pillars" className="mt-20 scroll-mt-24">
+          <div>
+            <div className="font-mono text-xs font-semibold uppercase tracking-widest text-amber-600 dark:text-amber-400">
+              Core Value Proposition
+            </div>
+            <h2 className="mt-1.5 text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
+              Product Ownership, Executive Alignment &amp; Commercial Execution
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
+              A rare blend of product specification, R&amp;D priority leadership, B2B sales &amp; client acquisition,
+              long-term customer relationship ownership, and hands-on engineering delivery.
+            </p>
+          </div>
+
+          <div className="mt-7 grid gap-5 md:grid-cols-2">
+            {LEADERSHIP_PILLARS.map((pillar) => {
+              const dotClass =
+                pillar.accent === 'amber'
+                  ? 'bg-amber-500'
+                  : pillar.accent === 'sky'
+                    ? 'bg-sky-500'
+                    : pillar.accent === 'emerald'
+                      ? 'bg-emerald-500'
+                      : 'bg-indigo-500';
+              return (
+                <div
+                  key={pillar.title}
+                  className="rounded-2xl border border-slate-200/90 bg-white/95 p-6 shadow-xs dark:border-slate-800/90 dark:bg-[#0D121F]"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <span className={`h-2.5 w-2.5 rounded-full ${dotClass}`} />
+                    <h3 className="text-lg font-bold tracking-tight text-slate-950 dark:text-white">
+                      {pillar.title}
+                    </h3>
+                  </div>
+                  <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+                    {pillar.subtitle}
+                  </p>
+                  <ul className="mt-4 space-y-2.5">
+                    {pillar.points.map((pt) => (
+                      <li
+                        key={pt}
+                        className="flex items-start gap-2.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300"
+                      >
+                        <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${dotClass}`} />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
         </section>
 
         {/* PORTFOLIO PROJECTS SECTION */}
@@ -602,11 +659,11 @@ export default function App() {
               Let’s Connect
             </div>
             <h2 className="mt-2 text-3xl font-bold tracking-tight">
-              Looking for a builder who owns both product outcomes and production code?
+              Looking for a leader who owns product specs, R&amp;D priorities, client growth, and shipped code?
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-300">
-              Reach out directly for Technical Product Operations, Solutions Engineering, Customer
-              Lifecycle Leadership, or Full-Stack AI roles.
+              Reach out directly for Product Operations, Product Management, Solutions Engineering,
+              B2B Customer Lifecycle Leadership, or Full-Stack AI roles.
             </p>
           </div>
 
