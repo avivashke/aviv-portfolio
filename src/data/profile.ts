@@ -62,8 +62,8 @@ export const PROFILE = {
     { value: '4', label: 'Spoken Languages', detail: 'Hebrew, English, Spanish & Arabic' },
   ],
   languages: [
-    { name: 'Hebrew', level: 'Native / Fluent', pct: 100 },
-    { name: 'English', level: 'Fluent', pct: 96 },
+    { name: 'Hebrew', level: 'Native', pct: 100 },
+    { name: 'English', level: 'Native', pct: 100 },
     { name: 'Spanish', level: 'Fluent', pct: 94 },
     { name: 'Arabic', level: 'Upper Intermediate (B2)', pct: 74 },
   ],
