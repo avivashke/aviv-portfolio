@@ -221,7 +221,7 @@ export default function App() {
                 <img
                   src="/avatar.jpg"
                   alt="Aviv Ashkenazi"
-                  className="h-full w-full scale-110 object-cover"
+                  className="h-full w-full object-cover object-top"
                 />
               </div>
             </div>
