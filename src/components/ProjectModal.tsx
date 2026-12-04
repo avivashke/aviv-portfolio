@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { X, ExternalLink, Github, Layers, CheckCircle2, Sparkles } from 'lucide-react';
 import type { Project } from '../data/profile';
 
@@ -8,16 +8,44 @@ interface ProjectModalProps {
 }
 
 export function ProjectModal({ project, onClose }: ProjectModalProps) {
+  const panelRef = useRef<HTMLDivElement>(null);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+  const prevFocusRef = useRef<HTMLElement | null>(null);
+
   useEffect(() => {
     if (!project) return;
+    prevFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    requestAnimationFrame(() => closeBtnRef.current?.focus());
+
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+        return;
+      }
+      if (e.key === 'Tab' && panelRef.current) {
+        const items = Array.from(
+          panelRef.current.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])')
+        );
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     document.body.style.overflow = 'hidden';
     window.addEventListener('keydown', handleKey);
     return () => {
       document.body.style.overflow = '';
       window.removeEventListener('keydown', handleKey);
+      if (prevFocusRef.current && document.contains(prevFocusRef.current)) {
+        prevFocusRef.current.focus();
+      }
     };
   }, [project, onClose]);
 
@@ -32,6 +60,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
       onClick={onClose}
     >
       <div
+        ref={panelRef}
         className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-[#0D121F]"
         onClick={(e) => e.stopPropagation()}
       >
@@ -51,18 +80,19 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   {project.year} · avivashke/{project.repoName}
                 </span>
               </div>
-              <h3 id="modal-title" className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
+              <h2 id="modal-title" className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
                 {project.name}
-              </h3>
+              </h2>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{project.tagline}</p>
             </div>
             <button
+              ref={closeBtnRef}
               type="button"
               onClick={onClose}
               aria-label="Close project details"
               className="rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
             >
-              <X className="h-5 w-5" />
+              <X className="h-5 w-5" aria-hidden="true" />
             </button>
           </div>
 
@@ -71,10 +101,10 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </p>
 
           <div className="mt-6">
-            <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400">
+              <CheckCircle2 className="h-4 w-4 text-emerald-500" aria-hidden="true" />
               Engineering Highlights
-            </h4>
+            </h3>
             <ul className="mt-3 space-y-2.5">
               {project.highlights.map((item) => (
                 <li key={item} className="flex items-start gap-2.5 text-sm text-slate-700 dark:text-slate-300">
@@ -89,20 +119,20 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </div>
 
           <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-900/60">
-            <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <Layers className="h-4 w-4 text-sky-500" />
+            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400">
+              <Layers className="h-4 w-4 text-sky-500" aria-hidden="true" />
               System Architecture
-            </h4>
+            </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
               {project.architecture}
             </p>
           </div>
 
           <div className="mt-4 rounded-xl border border-amber-500/20 bg-amber-500/5 p-4">
-            <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">
-              <Sparkles className="h-4 w-4" />
+            <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+              <Sparkles className="h-4 w-4" aria-hidden="true" />
               Why It Matters
-            </h4>
+            </h3>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
               {project.impact}
             </p>

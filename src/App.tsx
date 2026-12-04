@@ -13,11 +13,13 @@ import {
   Layers,
   Mail,
   MapPin,
+  Menu,
   Moon,
   Phone,
   Sparkles,
   Sun,
   Terminal,
+  X,
 } from 'lucide-react';
 import {
   EXPERIENCE,
@@ -29,6 +31,8 @@ import {
   type ProjectCategory,
 } from './data/profile';
 import { ProjectModal } from './components/ProjectModal';
+import { AccessibilityWidget } from './components/AccessibilityWidget';
+import { LegalComplianceModal, PrivacyStorageBanner, type LegalDocType } from './components/LegalCompliance';
 
 const CATEGORIES: ('All' | ProjectCategory)[] = [
   'All',
@@ -43,6 +47,21 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState<'All' | ProjectCategory>('All');
   const [activeProject, setActiveProject] = useState<Project | null>(null);
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [legalDoc, setLegalDoc] = useState<LegalDocType>(null);
+  const [a11yOpen, setA11yOpen] = useState(false);
+  const [clearedNotice, setClearedNotice] = useState('');
+
+  const clearLocalPreferences = () => {
+    try {
+      localStorage.removeItem('theme');
+      localStorage.removeItem('portfolio_a11y_prefs_v1');
+      localStorage.removeItem('portfolio_privacy_consent_v1');
+    } catch { /* ignore */ }
+    setClearedNotice('Local browser preferences cleared.');
+    setTimeout(() => setClearedNotice(''), 3000);
+    setLegalDoc(null);
+  };
 
   const toggleTheme = () => {
     const next = !dark;
@@ -72,7 +91,10 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen bg-slate-50 text-slate-900 dark:bg-[#080B12] dark:text-slate-100">
+    <div id="top" className="relative min-h-screen bg-slate-50 text-slate-900 dark:bg-[#080B12] dark:text-slate-100">
+      <a href="#main-content" className="skip-link">
+        Skip to main content · דלג לתוכן הראשי
+      </a>
       {/* Subtle ambient background */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden">
         <div className="bg-grid-pattern absolute inset-0 opacity-60" />
@@ -90,13 +112,13 @@ export default function App() {
               <div className="text-sm font-bold tracking-tight text-slate-900 dark:text-white">
                 {PROFILE.name}
               </div>
-              <div className="font-mono text-[11px] text-slate-500 dark:text-slate-400">
+              <div className="font-mono text-[11px] text-slate-600 dark:text-slate-400">
                 Product Ops · Full-Stack AI
               </div>
             </div>
           </a>
 
-          <nav className="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex dark:text-slate-300">
+          <nav aria-label="Primary navigation" className="hidden items-center gap-6 text-sm font-medium text-slate-700 md:flex dark:text-slate-300">
             <a href="#pillars" className="transition hover:text-slate-950 dark:hover:text-white">
               Strengths
             </a>
@@ -117,25 +139,49 @@ export default function App() {
           <div className="flex items-center gap-2">
             <button
               type="button"
+              onClick={() => setMobileMenuOpen((v) => !v)}
+              aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav-panel"
+              className="rounded-xl border border-slate-200 bg-white p-2 text-slate-700 transition hover:bg-slate-100 md:hidden dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              {mobileMenuOpen ? <X className="h-4 w-4" aria-hidden="true" /> : <Menu className="h-4 w-4" aria-hidden="true" />}
+            </button>
+            <button
+              type="button"
               onClick={toggleTheme}
-              aria-label="Toggle color theme"
+              aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
+              aria-pressed={dark}
               className="rounded-xl border border-slate-200 bg-white p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
             >
-              {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+              {dark ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
             </button>
             <a
               href={PROFILE.cvPdfPath}
               download="Aviv_Ashkenazi_CV.pdf"
               className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-slate-800 sm:text-sm dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
             >
-              <Download className="h-3.5 w-3.5" />
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Download CV</span>
             </a>
           </div>
         </div>
+        {mobileMenuOpen && (
+          <nav
+            id="mobile-nav-panel"
+            aria-label="Mobile navigation"
+            className="flex flex-wrap gap-3 border-t border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 md:hidden dark:border-slate-800 dark:bg-[#080B12] dark:text-slate-200"
+          >
+            <a href="#pillars" onClick={() => setMobileMenuOpen(false)}>Strengths</a>
+            <a href="#projects" onClick={() => setMobileMenuOpen(false)}>Projects</a>
+            <a href="#experience" onClick={() => setMobileMenuOpen(false)}>Experience</a>
+            <a href="#skills" onClick={() => setMobileMenuOpen(false)}>Skills</a>
+            <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact</a>
+          </nav>
+        )}
       </header>
 
-      <main id="top" className="relative mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16">
+      <main id="main-content" tabIndex={-1} className="relative mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16">
         {/* HERO SECTION */}
         <section className="grid items-center gap-10 lg:grid-cols-[1fr_auto]">
           <div>
@@ -336,6 +382,7 @@ export default function App() {
                 <button
                   key={cat}
                   type="button"
+                  aria-pressed={active}
                   onClick={() => setSelectedCategory(cat)}
                   className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
                     active
@@ -384,7 +431,7 @@ export default function App() {
                         </span>
                       )}
                     </div>
-                    <span className="font-mono text-xs text-slate-400">{project.year}</span>
+                    <span className="font-mono text-xs text-slate-600 dark:text-slate-400">{project.year}</span>
                   </div>
 
                   <h3 className="mt-3 text-xl font-bold tracking-tight text-slate-950 dark:text-white">
@@ -407,7 +454,7 @@ export default function App() {
                       </span>
                     ))}
                     {project.stack.length > 6 && (
-                      <span className="rounded-md px-1.5 py-0.5 font-mono text-[11px] text-slate-400">
+                      <span className="rounded-md px-1.5 py-0.5 font-mono text-[11px] text-slate-600 dark:text-slate-400">
                         +{project.stack.length - 6}
                       </span>
                     )}
@@ -638,7 +685,14 @@ export default function App() {
                       {lang.level}
                     </span>
                   </div>
-                  <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                  <div
+                    role="progressbar"
+                    aria-label={`${lang.name} proficiency`}
+                    aria-valuenow={lang.pct}
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800"
+                  >
                     <div
                       className="h-full rounded-full bg-gradient-to-r from-amber-500 to-sky-500"
                       style={{ width: `${lang.pct}%` }}
@@ -704,14 +758,42 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="border-t border-slate-200/80 py-8 text-center text-xs text-slate-500 dark:border-slate-800/80 dark:text-slate-400">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 sm:flex-row sm:px-6">
-          <span>© {new Date().getFullYear()} {PROFILE.name}. Built with React, TypeScript & Tailwind CSS.</span>
-          <span className="font-mono">Deployed on Cloudflare Workers Static Assets</span>
+      <div aria-live="polite" className="sr-only">
+        {copiedEmail ? 'Email address copied to clipboard.' : clearedNotice}
+      </div>
+
+      <footer className="border-t border-slate-200/80 py-8 pb-20 text-center text-xs text-slate-600 dark:border-slate-800/80 dark:text-slate-400">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6">
+          <span>© {new Date().getFullYear()} {PROFILE.name}. Built with React, TypeScript &amp; Tailwind CSS.</span>
+          <nav aria-label="Legal and accessibility links" className="flex flex-wrap items-center justify-center gap-4">
+            <button type="button" onClick={() => setA11yOpen(true)} className="underline hover:text-slate-950 dark:hover:text-white">
+              Accessibility Menu
+            </button>
+            <button type="button" onClick={() => setLegalDoc('accessibility')} className="underline hover:text-slate-950 dark:hover:text-white">
+              Accessibility Statement · הצהרת נגישות
+            </button>
+            <button type="button" onClick={() => setLegalDoc('privacy')} className="underline hover:text-slate-950 dark:hover:text-white">
+              Privacy Policy · מדיניות פרטיות
+            </button>
+            <button type="button" onClick={() => setLegalDoc('terms')} className="underline hover:text-slate-950 dark:hover:text-white">
+              Terms of Use · תנאי שימוש
+            </button>
+          </nav>
         </div>
       </footer>
 
       <ProjectModal project={activeProject} onClose={() => setActiveProject(null)} />
+      <AccessibilityWidget
+        externalOpen={a11yOpen}
+        onExternalClose={() => setA11yOpen(false)}
+        onOpenStatement={() => setLegalDoc('accessibility')}
+      />
+      <PrivacyStorageBanner onOpenPrivacy={() => setLegalDoc('privacy')} />
+      <LegalComplianceModal
+        doc={legalDoc}
+        onClose={() => setLegalDoc(null)}
+        onClearLocalData={clearLocalPreferences}
+      />
     </div>
   );
 }
