@@ -59,7 +59,7 @@ export const PROFILE = {
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
-    { value: '10', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 7 Live on Cloudflare' },
+    { value: '10', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 8 Live on Cloudflare' },
     { value: 'DB+Logs', label: 'Hands-On Diagnostics', detail: 'Code Reading, SQL, Kibana & Grafana' },
   ],
   languages: [
@@ -369,25 +369,26 @@ export const PROJECTS: Project[] = [
     id: 'vs-shifts',
     name: 'VS Shifts',
     repoName: 'VS_Shifts',
-    tagline: 'Full-stack employee shift scheduling, Recharts analytics & automated cron reporting',
+    tagline: 'Bilingual workforce scheduling, labor compliance engine, auto-scheduler & Recharts payroll analytics',
     summary:
-      'Built to streamline technical support operations—combining weekly/monthly/yearly shift calendars, employee availability management, Recharts coverage analytics, Excel/CSV import-export, Google OAuth, and automated node-cron email reporting.',
+      'Production-ready bilingual (EN/HE + RTL) workforce operations platform originally built for 24/7 technical support & NOC scheduling—featuring Team Matrix & Coverage Grid views, real-time overlap/min-rest/overtime/PTO compliance checks, one-click Auto-Scheduler, Shift Swaps & PTO approvals, live Recharts analytics, and formula-safe 3-sheet Excel payroll exports.',
     category: 'SaaS & Operations',
-    year: '2024',
+    year: '2026',
     repoUrl: 'https://github.com/avivashke/VS_Shifts',
+    liveUrl: 'https://vs-shifts.avivashke95.workers.dev',
     accentFrom: '#6366f1',
     accentTo: '#0ea5e9',
-    stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'MySQL', 'Sequelize / Prisma', 'Recharts', 'node-cron'],
+    stack: ['React 18', 'Vite 6', 'Tailwind CSS', 'Recharts', 'SheetJS', 'Vitest', 'Cloudflare Workers', 'IS 5568 A11y'],
     highlights: [
-      'Multi-horizon shift scheduling (weekly, monthly, yearly) with automated state persistence and validation',
-      'Shift comparison analytics and visual dashboards powered by Recharts',
-      'Automated recurring operational email reports driven by node-cron, nodemailer, and Google APIs',
-      'Spreadsheet import/export pipeline built on SheetJS (xlsx), PapaParse, and FileSaver',
+      'Real-time labor compliance engine blocks double-booked/PTO shifts and alerts on overnight min-rest violations, overtime caps & consecutive day streaks',
+      'One-click Smart Auto-Scheduler & Copy Previous Week fill uncovered Morning/Evening/Night/On-Call SLA gaps using fair-load balancing',
+      'Live Recharts analytics & 1.25x/1.5x overtime payroll ledger with hardened 3-sheet Excel (.xlsx) export & CSV/Excel formula-injection protection',
+      'Shift Swap & PTO approval workflow that updates the live schedule automatically, backed by Vitest unit tests and IS 5568 / Amendment 13 compliance',
     ],
     architecture:
-      'React + Tailwind frontend paired with Node.js scheduling/reporting services and a MySQL relational schema modeled in Sequelize and Prisma.',
+      'Code-split React 18 + Vite 6 SPA deployed on Cloudflare Workers Static Assets with a unit-tested scheduling/payroll engine, strict CSP headers, local-first JSON backup/restore, and full EN/HE RTL support.',
     impact:
-      'Originated from real support-operations scheduling needs at VoiceSpin—bridging operational pain points with full-stack automation.',
+      'Originated from real 24/7 support-operations scheduling needs at VoiceSpin—upgraded into a live, unit-tested workforce intelligence platform.',
   },
 ];
 
