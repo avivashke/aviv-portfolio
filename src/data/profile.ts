@@ -138,9 +138,9 @@ export const PROJECTS: Project[] = [
     id: 'citesignal',
     name: 'CiteSignal',
     repoName: 'citesignal',
-    tagline: 'Global AI Visibility (GEO) & indexed PR distribution SaaS on Cloudflare Workers, D1 & Paddle',
+    tagline: 'Global AI Visibility (GEO) & indexed PR distribution SaaS on Cloudflare Workers, D1 & PayPal Orders v2',
     summary:
-      'A full-stack Generative Engine Optimization (GEO) SaaS platform that audits live websites for AI crawler readiness (GPTBot, PerplexityBot, ClaudeBot, Google-Extended), drafts 5 tailored PR previews via Gemini 2.5 Flash, processes global multi-currency billing via Paddle Merchant of Record, and tracks citations across AI answer engines.',
+      'A full-stack Generative Engine Optimization (GEO) SaaS platform that audits live websites for AI crawler readiness (GPTBot, PerplexityBot, ClaudeBot, Google-Extended), drafts 5 tailored PR previews via Gemini 2.5 Flash, processes global multi-currency payments via PayPal Checkout Orders v2 (cards + PayPal), and tracks citations across AI answer engines.',
     category: 'SaaS & Operations',
     year: '2026',
     featured: true,
@@ -149,17 +149,17 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://cite-signal.com',
     accentFrom: '#0ea5e9',
     accentTo: '#6366f1',
-    stack: ['TypeScript', 'Hono', 'Cloudflare Workers', 'Cloudflare D1', 'Paddle Billing', 'Gemini 2.5 Flash', 'Resend', 'Cron Triggers'],
+    stack: ['TypeScript', 'Hono', 'Cloudflare Workers', 'Cloudflare D1', 'PayPal Orders v2', 'Gemini 2.5 Flash', 'Resend', 'Cron Triggers'],
     highlights: [
       'Live HTML, JSON-LD, OpenGraph & robots.txt crawler audit computing a 4-pillar 0–100 GEO Readiness Score',
       'Resilient AI article preview pipeline (Gemini 2.5 Flash -> Free Web LLM -> Deterministic Template fallback)',
-      'Global multi-currency (USD/EUR/GBP) Paddle MoR checkout with Web Crypto HMAC-SHA256 webhook verification and timing-safe comparison',
-      '6-table D1 SQLite schema powering customer citation tracking, secret-guarded admin fulfillment, and daily Resend Cron digests',
+      'Zero-SDK PayPal Checkout Orders v2 integration (Visa/Mastercard guest checkout + PayPal) with server-authoritative capture and multi-currency USD/EUR/GBP support',
+      '6-table D1 SQLite schema powering order/citation tracking, admin fulfillment, daily Resend Cron digests, in-page WhatsApp chat widget & full technical SEO (robots.txt, sitemap.xml, canonicals)',
     ],
     architecture:
-      'Hono edge API + static PWA assets deployed on Cloudflare Workers with custom domain routing (cite-signal.com), 6-table Cloudflare D1 relational persistence, Paddle Billing webhooks, and scheduled 07:00 UTC daily email digests.',
+      'Hono edge API + responsive static PWA assets deployed on Cloudflare Workers with custom domain routing (cite-signal.com), 6-table Cloudflare D1 relational persistence, pure-fetch PayPal Orders v2 capture, and scheduled 07:00 UTC daily email digests.',
     impact:
-      'Demonstrates commercial SaaS product architecture, global Merchant-of-Record billing security, and real-time AI search visibility tooling.',
+      'Demonstrates commercial SaaS product architecture, server-authoritative global checkout engineering, and real-time AI search visibility tooling.',
   },
   {
     id: 'wan2gp-studio',
@@ -255,10 +255,10 @@ export const PROJECTS: Project[] = [
     accentTo: '#06b6d4',
     stack: ['JavaScript', 'Cloudflare Workers', 'D1', 'Workers AI', 'Cron Triggers', 'WebLLM (WebGPU)', 'Lightweight Charts', 'Docker'],
     highlights: [
-      '24/7 autonomous research cycles via Cloudflare Cron Triggers (every 15 minutes) and GitHub Actions',
+      '24/7 autonomous research cycles via Cloudflare Cron Triggers (every 15 minutes) and GitHub Actions synced to canonical Cloudflare D1',
+      'Top 10 World’s Most Profitable Traders mirror portfolios combining SEC 13F legends, Consensus allocation, and live OKX Top 10 sleeves',
       'Multi-component execution cost model incorporating maker/taker fees, bid-ask spread, and volatility-adjusted impact cost',
-      'Zero-limit AI fallback chain combining LRU multi-provider API pooling, Cloudflare Workers AI, and in-browser WebGPU WebLLM',
-      'Automatic semantic versioning (v1.N) upon out-of-sample gains plus code export to 6 algorithmic trading platforms',
+      'Zero-limit AI fallback chain (LRU API pooling, Workers AI, WebGPU WebLLM) + semantic versioning & export to 6 trading platforms',
     ],
     architecture:
       'Zero-build modular ES frontend + TradingView Lightweight Charts served via Cloudflare Workers Static Assets, backed by D1 SQL persistence, Workers AI, Node autonomous runner, and Docker/Capacitor targets.',
@@ -308,7 +308,7 @@ export const PROJECTS: Project[] = [
     highlights: [
       'PDF geometry engine groups items by baseline, reconstructs two-column layouts, and strips repeating headers/footers',
       'Lazy client-side OCR pipeline deskews, upscales, contrast-stretches, and binarizes images before Tesseract recognition',
-      'Syllable-snapping ChordSheet renderer prevents chords from splitting words and normalizes jazz notation (CΔ7, Bø7, etc.)',
+      'Syllable-snapping ChordSheet renderer with live capo/transpose shifting, pinned chord shapes above every occurrence, and jazz notation normalization',
       'Tested with Bun Test against local Miniflare D1 and auto-deployed via GitHub Actions with live health checks',
     ],
     architecture:
@@ -320,26 +320,26 @@ export const PROJECTS: Project[] = [
     id: 'quietfold',
     name: 'Quietfold',
     repoName: 'Dropshipping',
-    tagline: 'Edge digital-product storefront generating custom printable PDFs on demand',
+    tagline: 'Global printable & print-on-demand commerce platform on Cloudflare Workers, D1, PayPal Orders v2 & AI Studio',
     summary:
-      'A complete zero-inventory e-commerce storefront for undated printable planners built on Next.js 15 and OpenNext for Cloudflare Workers—generating A4 and US Letter PDFs dynamically at the edge with signed download links and automated AgentMail support.',
+      'A production-ready dual-fulfillment e-commerce PWA (instant A4/US Letter edge PDFs via pdf-lib + global printed editions) built on Hono, Cloudflare Workers, 8-table D1 SQLite, PayPal Checkout Orders v2 (Visa/Mastercard guest checkout + PayPal), a 3-tier AI Content Studio, Admin Command Center, and daily Resend Cron digests.',
     category: 'Marketplaces & Commerce',
     year: '2026',
     repoUrl: 'https://github.com/avivashke/Dropshipping',
     liveUrl: 'https://quietfold.avivashke95.workers.dev',
     accentFrom: '#eab308',
     accentTo: '#22c55e',
-    stack: ['Next.js 15', 'TypeScript', 'Tailwind v4', 'OpenNext', 'Cloudflare Workers', 'pdf-lib', 'Stripe', 'AgentMail'],
+    stack: ['TypeScript', 'Hono', 'Cloudflare Workers', 'Cloudflare D1', 'PayPal Orders v2', 'pdf-lib', 'Gemini 2.5 Flash', 'PWA'],
     highlights: [
-      'Programmatic edge PDF generator (pdf-lib) creates crisp A4 and US Letter planners on demand with zero static file storage',
-      'Cryptographically signed download tokens and verified Stripe / Lemon Squeezy fulfillment webhooks',
-      'Zero-key demo checkout mode lets visitors test the complete purchase-to-PDF-download path immediately',
-      'Signature-verified AgentMail support webhook automates customer reply workflows',
+      'Zero-SDK PayPal Checkout Orders v2 REST integration supporting guest credit/debit card checkout & PayPal across USD/EUR/GBP with server-side capture in D1',
+      'Dual fulfillment: dynamic edge pdf-lib A4/US Letter planner generation with HMAC-SHA256 signed links + printed edition shipping estimator, bundles & promo codes',
+      'Modular 3-tier AI Merchandising & Ad Studio (Gemini 2.5 Flash -> Free Open Model Pool -> Editorial Template fallback)',
+      'First-party D1 analytics (8 tables), password-protected Admin Command Center, daily 07:00 UTC Resend digests, installable PWA & WhatsApp support',
     ],
     architecture:
-      'Next.js 15 App Router compiled to Cloudflare Workers via @opennextjs/cloudflare with API routes for checkout, webhooks, and streaming PDF delivery.',
+      'Hono edge API + static PWA storefront deployed on Cloudflare Workers Static Assets with 8-table Cloudflare D1 migrations, pure-fetch PayPal Orders v2 client, edge pdf-lib generation, and daily Cron digest triggers.',
     impact:
-      'Showcases modern edge e-commerce architecture, programmatic PDF engineering, and turnkey webhook security.',
+      'Showcases end-to-end global commerce engineering, edge PDF synthesis, CRO/merchandising automation, and zero-dependency Cloudflare Workers architecture.',
   },
   {
     id: 'esmeh',
