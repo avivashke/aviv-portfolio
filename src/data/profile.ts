@@ -13,6 +13,7 @@ export interface Project {
   category: ProjectCategory;
   year: string;
   featured?: boolean;
+  isNew?: boolean;
   repoUrl: string;
   liveUrl?: string;
   accentFrom: string;
@@ -58,7 +59,7 @@ export const PROFILE = {
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
-    { value: '8', label: 'End-to-End Live Apps', detail: 'AI-Assisted Delivery · 6 Live on Cloudflare' },
+    { value: '10', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 7 Live on Cloudflare' },
     { value: 'DB+Logs', label: 'Hands-On Diagnostics', detail: 'Code Reading, SQL, Kibana & Grafana' },
   ],
   languages: [
@@ -133,6 +134,59 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'citesignal',
+    name: 'CiteSignal',
+    repoName: 'citesignal',
+    tagline: 'Global AI Visibility (GEO) & indexed PR distribution SaaS on Cloudflare Workers, D1 & Paddle',
+    summary:
+      'A full-stack Generative Engine Optimization (GEO) SaaS platform that audits live websites for AI crawler readiness (GPTBot, PerplexityBot, ClaudeBot, Google-Extended), drafts 5 tailored PR previews via Gemini 2.5 Flash, processes global multi-currency billing via Paddle Merchant of Record, and tracks citations across AI answer engines.',
+    category: 'SaaS & Operations',
+    year: '2026',
+    featured: true,
+    isNew: true,
+    repoUrl: 'https://github.com/avivashke/citesignal',
+    liveUrl: 'https://cite-signal.com',
+    accentFrom: '#0ea5e9',
+    accentTo: '#6366f1',
+    stack: ['TypeScript', 'Hono', 'Cloudflare Workers', 'Cloudflare D1', 'Paddle Billing', 'Gemini 2.5 Flash', 'Resend', 'Cron Triggers'],
+    highlights: [
+      'Live HTML, JSON-LD, OpenGraph & robots.txt crawler audit computing a 4-pillar 0–100 GEO Readiness Score',
+      'Resilient AI article preview pipeline (Gemini 2.5 Flash -> Free Web LLM -> Deterministic Template fallback)',
+      'Global multi-currency (USD/EUR/GBP) Paddle MoR checkout with Web Crypto HMAC-SHA256 webhook verification and timing-safe comparison',
+      '6-table D1 SQLite schema powering customer citation tracking, secret-guarded admin fulfillment, and daily Resend Cron digests',
+    ],
+    architecture:
+      'Hono edge API + static PWA assets deployed on Cloudflare Workers with custom domain routing (cite-signal.com), 6-table Cloudflare D1 relational persistence, Paddle Billing webhooks, and scheduled 07:00 UTC daily email digests.',
+    impact:
+      'Demonstrates commercial SaaS product architecture, global Merchant-of-Record billing security, and real-time AI search visibility tooling.',
+  },
+  {
+    id: 'wan2gp-studio',
+    name: 'Wan2GP Studio',
+    repoName: 'wan2gp-studio',
+    tagline: 'Two-track AI video batch pipeline & code-driven motion graphics studio on Workers AI & FFmpeg',
+    summary:
+      'Combines a zero-credit faceless YouTube Shorts batch pipeline (Cloudflare Workers AI Llama 3.3 70B + optional BYOK Claude/OpenAI/Gemini + local GPU Wan2GP scripts) with a 6-theme code-driven motion graphics engine supporting live 60fps Canvas/MediaRecorder export and local Python/Pillow/FFmpeg RTL MP4 rendering.',
+    category: 'AI & Agents',
+    year: '2026',
+    featured: true,
+    isNew: true,
+    repoUrl: 'https://github.com/avivashke/wan2gp-studio',
+    accentFrom: '#f97316',
+    accentTo: '#ec4899',
+    stack: ['JavaScript', 'Cloudflare Workers AI', 'Llama 3.3 70B', 'Node.js', 'Python', 'Pillow', 'FFmpeg', 'HTML5 Canvas'],
+    highlights: [
+      'Serverless edge LLM script & cinematic prompt generator using Cloudflare Workers AI Llama 3.3 70B out of the box plus ephemeral BYOK for Claude, OpenAI & Gemini',
+      'Exports structured batch_queue.json, prompt sheets, and turnkey local GPU scripts (install_wan2gp.sh & run_batch.py) for zero-credit nightly rendering',
+      '6 curated motion-graphics themes with 60fps HTML5 Canvas preview and direct in-browser MediaRecorder + Web Audio synth export',
+      'Local Python + Pillow + NumPy + FFmpeg 30fps H.264 renderer with cubic-eased kinetic typography and full Hebrew RTL BiDi support',
+    ],
+    architecture:
+      'Dual-runtime design: runs serverlessly on Cloudflare Workers (worker/index.js + Workers AI + static assets) for zero-setup browser workflows, or locally via Node.js (server.js) coordinating Python/FFmpeg MP4 renders and local Wan2GP GPU queues.',
+    impact:
+      'Showcases end-to-end AI media automation, multi-provider LLM orchestration, and creative engineering across JavaScript, Web Audio/Canvas, and Python/FFmpeg.',
+  },
   {
     id: 'jobi-ai',
     name: 'Jobi AI',
