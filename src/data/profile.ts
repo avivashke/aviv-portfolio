@@ -167,7 +167,7 @@ export const PROJECTS: Project[] = [
     repoName: 'wan2gp-studio',
     tagline: 'Two-track AI video batch pipeline & code-driven motion graphics studio on Workers AI & FFmpeg',
     summary:
-      'Combines a zero-credit faceless YouTube Shorts batch pipeline (Cloudflare Workers AI Llama 3.3 70B + optional BYOK Claude/OpenAI/Gemini + local GPU Wan2GP scripts) with a 6-theme code-driven motion graphics engine supporting live 60fps Canvas/MediaRecorder export and local Python/Pillow/FFmpeg RTL MP4 rendering.',
+      'Combines a zero-credit faceless YouTube Shorts batch pipeline (Cloudflare Workers AI Llama 3.3 70B + optional BYOK Claude/OpenAI/Gemini + local GPU Wan2GP scripts + YouTube Data API v3 auto-scheduler) with a 6-theme code-driven motion graphics engine supporting live 60fps Canvas export and local Python/Pillow/FFmpeg/edge-tts Hebrew & English MP4 rendering.',
     category: 'AI & Agents',
     year: '2026',
     featured: true,
@@ -175,12 +175,12 @@ export const PROJECTS: Project[] = [
     repoUrl: 'https://github.com/avivashke/wan2gp-studio',
     accentFrom: '#f97316',
     accentTo: '#ec4899',
-    stack: ['JavaScript', 'Cloudflare Workers AI', 'Llama 3.3 70B', 'Node.js', 'Python', 'Pillow', 'FFmpeg', 'HTML5 Canvas'],
+    stack: ['JavaScript', 'Cloudflare Workers AI', 'Llama 3.3 70B', 'Node.js', 'Python', 'FFmpeg', 'edge-tts', 'YouTube API v3'],
     highlights: [
       'Serverless edge LLM script & cinematic prompt generator using Cloudflare Workers AI Llama 3.3 70B out of the box plus ephemeral BYOK for Claude, OpenAI & Gemini',
-      'Exports structured batch_queue.json, prompt sheets, and turnkey local GPU scripts (install_wan2gp.sh & run_batch.py) for zero-credit nightly rendering',
+      'Exports structured batch_queue.json, local GPU Wan2GP runners, and a YouTube Data API v3 auto-uploader with spaced publishAt scheduling on the free quota tier',
       '6 curated motion-graphics themes with 60fps HTML5 Canvas preview and direct in-browser MediaRecorder + Web Audio synth export',
-      'Local Python + Pillow + NumPy + FFmpeg 30fps H.264 renderer with cubic-eased kinetic typography and full Hebrew RTL BiDi support',
+      'Local Python + Pillow + FFmpeg 30fps H.264 renderer with free edge-tts Hebrew/English neural voiceover and full RTL BiDi support',
     ],
     architecture:
       'Dual-runtime design: runs serverlessly on Cloudflare Workers (worker/index.js + Workers AI + static assets) for zero-setup browser workflows, or locally via Node.js (server.js) coordinating Python/FFmpeg MP4 renders and local Wan2GP GPU queues.',
