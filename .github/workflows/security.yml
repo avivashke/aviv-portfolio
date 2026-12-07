@@ -29,9 +29,10 @@ jobs:
             exit 1
           fi
 
-      - name: Install dependencies & verify build
+      - name: Install dependencies, test & verify build
         run: |
           npm ci --ignore-scripts
           npm run typecheck
+          npm test
           npm run build
           npm audit --audit-level=high || echo "::warning::Review npm audit advisories"
