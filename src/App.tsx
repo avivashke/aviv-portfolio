@@ -7,16 +7,19 @@ import {
   Copy,
   Download,
   ExternalLink,
+  FileSpreadsheet,
   Github,
   Globe2,
   GraduationCap,
   Layers,
+  Lock,
   Mail,
   MapPin,
   Menu,
   Moon,
   Phone,
   Search,
+  ShieldCheck,
   Sparkles,
   Sun,
   Terminal,
@@ -95,7 +98,8 @@ export default function App() {
         p.name.toLowerCase().includes(q) ||
         p.tagline.toLowerCase().includes(q) ||
         p.summary.toLowerCase().includes(q) ||
-        p.stack.some((tech) => tech.toLowerCase().includes(q))
+        p.stack.some((tech) => tech.toLowerCase().includes(q)) ||
+        Boolean(p.standards?.some((std) => std.toLowerCase().includes(q)))
       );
     });
   }, [selectedCategory, searchQuery, liveOnly]);
@@ -384,12 +388,13 @@ export default function App() {
                 End-to-End Shipped Apps (AI-Assisted Delivery)
               </div>
               <h2 className="mt-1.5 text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
-                Production Applications &amp; Open Repositories
+                Production Applications &amp; Engineering Repositories
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
                 Architected, launched, and continuously updated end-to-end using my coding foundation and
-                modern AI-assisted development workflows. All {PROJECTS.length} repositories are public and MIT-licensed,
-                with {liveCount} live right now on Cloudflare—click any card for an architecture deep dive.
+                modern AI-assisted development workflows. Showcasing {PROJECTS.length} shipped apps with{' '}
+                {liveCount} live right now on Cloudflare—including IS 5568 accessibility, security headers,
+                and automated test suites.
               </p>
             </div>
           </div>
@@ -431,8 +436,8 @@ export default function App() {
                   type="search"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Filter by tech or keyword..."
-                  aria-label="Filter projects by technology or keyword"
+                  placeholder="Filter by tech, standard, keyword..."
+                  aria-label="Filter projects by technology, standard, or keyword"
                   className="w-full rounded-xl border border-slate-200 bg-white py-2 pl-9 pr-3 text-xs text-slate-800 placeholder:text-slate-400 transition focus:border-amber-500 focus:outline-none dark:border-slate-800 dark:bg-[#0D121F] dark:text-slate-100 dark:placeholder:text-slate-500"
                 />
               </div>
@@ -520,7 +525,26 @@ export default function App() {
                     {project.summary}
                   </p>
 
-                  <div className="mt-4 flex flex-wrap gap-1.5">
+                  {project.standards && project.standards.length > 0 && (
+                    <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                      <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
+                      {project.standards.slice(0, 3).map((std) => (
+                        <span
+                          key={std}
+                          className="rounded border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 font-mono text-[10px] font-medium text-emerald-800 dark:text-emerald-300"
+                        >
+                          {std}
+                        </span>
+                      ))}
+                      {project.standards.length > 3 && (
+                        <span className="font-mono text-[10px] text-emerald-700 dark:text-emerald-400">
+                          +{project.standards.length - 3}
+                        </span>
+                      )}
+                    </div>
+                  )}
+
+                  <div className="mt-3 flex flex-wrap gap-1.5">
                     {project.stack.slice(0, 6).map((tech) => (
                       <span
                         key={tech}
@@ -547,7 +571,7 @@ export default function App() {
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </button>
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       {project.liveUrl && (
                         <a
                           href={project.liveUrl}
@@ -559,15 +583,44 @@ export default function App() {
                           Live Demo
                         </a>
                       )}
-                      <a
-                        href={project.repoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-                      >
-                        <Github className="h-3 w-3" />
-                        Code
-                      </a>
+                      {project.sheetUrl && (
+                        <a
+                          href={project.sheetUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-1.5 text-xs font-semibold text-emerald-800 transition hover:bg-emerald-500/20 dark:text-emerald-300"
+                        >
+                          <FileSpreadsheet className="h-3 w-3" />
+                          CRM Sheet
+                        </a>
+                      )}
+                      {project.productSheetUrl && (
+                        <a
+                          href={project.productSheetUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg border border-sky-500/40 bg-sky-500/10 px-2.5 py-1.5 text-xs font-semibold text-sky-800 transition hover:bg-sky-500/20 dark:text-sky-300"
+                        >
+                          <FileSpreadsheet className="h-3 w-3" />
+                          Product Sheet
+                        </a>
+                      )}
+                      {project.repoUrl ? (
+                        <a
+                          href={project.repoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+                        >
+                          <Github className="h-3 w-3" />
+                          Code
+                        </a>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-semibold text-slate-600 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-400">
+                          <Lock className="h-3 w-3" />
+                          Private
+                        </span>
+                      )}
                     </div>
                   </div>
                 </div>

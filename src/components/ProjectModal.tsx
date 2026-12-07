@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { X, ExternalLink, Github, Layers, CheckCircle2, Sparkles } from 'lucide-react';
+import { X, ExternalLink, Github, Layers, CheckCircle2, Sparkles, FileSpreadsheet, ShieldCheck, Lock } from 'lucide-react';
 import type { Project } from '../data/profile';
 
 interface ProjectModalProps {
@@ -77,7 +77,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   {project.category}
                 </span>
                 <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
-                  {project.year} · avivashke/{project.repoName}
+                  {project.year} · {project.repoUrl ? `avivashke/${project.repoName}` : project.repoName}
                 </span>
               </div>
               <h2 id="modal-title" className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
@@ -99,6 +99,23 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           <p className="mt-5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
             {project.summary}
           </p>
+
+          {project.standards && project.standards.length > 0 && (
+            <div className="mt-4 flex flex-wrap items-center gap-1.5">
+              <span className="inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mr-1">
+                <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
+                Standards:
+              </span>
+              {project.standards.map((std) => (
+                <span
+                  key={std}
+                  className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[11px] font-medium text-emerald-800 dark:text-emerald-300"
+                >
+                  {std}
+                </span>
+              ))}
+            </div>
+          )}
 
           <div className="mt-6">
             <h3 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400">
@@ -163,15 +180,44 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 Open Live App
               </a>
             )}
-            <a
-              href={project.repoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
-            >
-              <Github className="h-4 w-4" />
-              View Source on GitHub
-            </a>
+            {project.sheetUrl && (
+              <a
+                href={project.sheetUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-500/20 dark:text-emerald-300"
+              >
+                <FileSpreadsheet className="h-4 w-4" />
+                Demo CRM Sheet
+              </a>
+            )}
+            {project.productSheetUrl && (
+              <a
+                href={project.productSheetUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-sky-500/40 bg-sky-500/10 px-4 py-2.5 text-sm font-semibold text-sky-800 transition hover:bg-sky-500/20 dark:text-sky-300"
+              >
+                <FileSpreadsheet className="h-4 w-4" />
+                Product Sheet
+              </a>
+            )}
+            {project.repoUrl ? (
+              <a
+                href={project.repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
+              >
+                <Github className="h-4 w-4" />
+                View Source on GitHub
+              </a>
+            ) : (
+              <span className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-100 px-3.5 py-2 text-xs font-semibold text-slate-600 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300">
+                <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+                Private Repository
+              </span>
+            )}
           </div>
         </div>
       </div>
