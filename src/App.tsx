@@ -243,7 +243,16 @@ export default function App() {
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-100 dark:hover:bg-slate-800"
               >
                 <Download className="h-4 w-4" />
-                View / Download CV (PDF)
+                CV (PDF)
+              </a>
+              <a
+                href={PROFILE.portfolioPdfPath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-sky-500/40 bg-sky-500/10 px-5 py-3 text-sm font-semibold text-sky-700 transition hover:bg-sky-500/20 dark:text-sky-300"
+              >
+                <Download className="h-4 w-4" />
+                Portfolio (PDF)
               </a>
               <a
                 href={PROFILE.github}

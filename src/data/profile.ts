@@ -54,6 +54,7 @@ export const PROFILE = {
   github: 'https://github.com/avivashke',
   githubHandle: '@avivashke',
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
+  portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
     'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and deep technical fluency. Grounded in a real coding and systems background, I fluently read and navigate production codebases, troubleshoot complex issues directly through system logs and SQL databases, and leverage modern AI-assisted workflows to architect, launch, and continuously maintain end-to-end cloud applications.',
   metrics: [
@@ -137,7 +138,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'citesignal',
     name: 'CiteSignal',
-    repoName: 'citesignal',
+    repoName: 'cite-signal',
     tagline: 'Global AI Visibility (GEO) & indexed PR distribution SaaS on Cloudflare Workers, D1 & PayPal Orders v2',
     summary:
       'A full-stack Generative Engine Optimization (GEO) SaaS platform that audits live websites for AI crawler readiness (GPTBot, PerplexityBot, ClaudeBot, Google-Extended), drafts 5 tailored PR previews via Gemini 2.5 Flash, processes global multi-currency payments via PayPal Checkout Orders v2 (cards + PayPal), and tracks citations across AI answer engines.',
@@ -145,7 +146,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     featured: true,
     isNew: true,
-    repoUrl: 'https://github.com/avivashke/citesignal',
+    repoUrl: 'https://github.com/avivashke/cite-signal',
     liveUrl: 'https://cite-signal.com',
     accentFrom: '#0ea5e9',
     accentTo: '#6366f1',
@@ -154,7 +155,7 @@ export const PROJECTS: Project[] = [
       'Live HTML, JSON-LD, OpenGraph & robots.txt crawler audit computing a 4-pillar 0–100 GEO Readiness Score',
       'Resilient AI article preview pipeline (Gemini 2.5 Flash -> Free Web LLM -> Deterministic Template fallback)',
       'Zero-SDK PayPal Checkout Orders v2 integration (Visa/Mastercard guest checkout + PayPal) with server-authoritative capture and multi-currency USD/EUR/GBP support',
-      '6-table D1 SQLite schema powering order/citation tracking, admin fulfillment, daily Resend Cron digests, in-page WhatsApp chat widget & full technical SEO (robots.txt, sitemap.xml, canonicals)',
+      'Full SEO/GEO architecture (llms.txt, multi-entity JSON-LD graph, 3 GEO pillar pages, Search Console), 6-table D1 fulfillment, WhatsApp chat & daily Resend Cron digests',
     ],
     architecture:
       'Hono edge API + responsive static PWA assets deployed on Cloudflare Workers with custom domain routing (cite-signal.com), 6-table Cloudflare D1 relational persistence, pure-fetch PayPal Orders v2 capture, and scheduled 07:00 UTC daily email digests.',
@@ -178,7 +179,7 @@ export const PROJECTS: Project[] = [
     stack: ['JavaScript', 'Cloudflare Workers AI', 'Llama 3.3 70B', 'Node.js', 'Python', 'FFmpeg', 'edge-tts', 'YouTube API v3'],
     highlights: [
       'Serverless edge LLM script & cinematic prompt generator using Cloudflare Workers AI Llama 3.3 70B out of the box plus ephemeral BYOK for Claude, OpenAI & Gemini',
-      'Exports structured batch_queue.json, local GPU Wan2GP runners, and a YouTube Data API v3 auto-uploader with spaced publishAt scheduling on the free quota tier',
+      'Direct in-app YouTube Data API v3 OAuth 2.0 connect & spaced auto-publishing, plus daily WhatsApp summary & error alerts via CallMeBot',
       '6 curated motion-graphics themes with 60fps HTML5 Canvas preview and direct in-browser MediaRecorder + Web Audio synth export',
       'Local Python + Pillow + FFmpeg 30fps H.264 renderer with free edge-tts Hebrew/English neural voiceover and full RTL BiDi support',
     ],
@@ -255,7 +256,7 @@ export const PROJECTS: Project[] = [
     accentTo: '#06b6d4',
     stack: ['JavaScript', 'Cloudflare Workers', 'D1', 'Workers AI', 'Cron Triggers', 'WebLLM (WebGPU)', 'Lightweight Charts', 'Docker'],
     highlights: [
-      '24/7 autonomous research cycles via Cloudflare Cron Triggers (every 15 minutes) and GitHub Actions synced to canonical Cloudflare D1',
+      '24/7 autonomous research cycles & redesigned architectural Command Floor via Cloudflare Cron Triggers synced to canonical Cloudflare D1',
       'Top 10 World’s Most Profitable Traders mirror portfolios combining SEC 13F legends, Consensus allocation, and live OKX Top 10 sleeves',
       'Multi-component execution cost model incorporating maker/taker fees, bid-ask spread, and volatility-adjusted impact cost',
       'Zero-limit AI fallback chain (LRU API pooling, Workers AI, WebGPU WebLLM) + semantic versioning & export to 6 trading platforms',
@@ -283,7 +284,7 @@ export const PROJECTS: Project[] = [
     highlights: [
       'Trilingual EN / ES / HE experience with native Hebrew RTL layout, 10 service categories, and 6-filter directory search',
       'First-party workerd-compatible auth: PBKDF2-SHA256 (100k iterations), HMAC-SHA256 HttpOnly cookies, magic links & GDPR export',
-      'Full booking, quote & escrow engine with 12% commission split, 14-day auto-release rule, dispute/refund flow & Stripe Connect abstraction',
+      '20 real Medellín service providers with booking, quote, direct WhatsApp flow & PayPal Orders v2 checkout on a 17-table D1 schema',
       'Backed by Architecture Decision Records (DECISIONS.md), 17-table D1 ERD, Vitest unit tests, and Playwright E2E suite',
     ],
     architecture:
@@ -333,8 +334,8 @@ export const PROJECTS: Project[] = [
     highlights: [
       'Zero-SDK PayPal Checkout Orders v2 REST integration supporting guest credit/debit card checkout & PayPal across USD/EUR/GBP with server-side capture in D1',
       'Dual fulfillment: dynamic edge pdf-lib A4/US Letter planner generation with HMAC-SHA256 signed links + printed edition shipping estimator, bundles & promo codes',
-      'Modular 3-tier AI Merchandising & Ad Studio (Gemini 2.5 Flash -> Free Open Model Pool -> Editorial Template fallback)',
-      'First-party D1 analytics (8 tables), password-protected Admin Command Center, daily 07:00 UTC Resend digests, installable PWA & WhatsApp support',
+      'Automated Pinterest API v5 publishing engine (3 pins/day Cron, D1 queue, OAuth & Admin panel) plus 3-tier AI Merchandising & Ad Studio',
+      'First-party D1 analytics (8 tables), local on-page floating chat widget backed by D1 & Resend, daily 07:00 UTC digests & installable PWA',
     ],
     architecture:
       'Hono edge API + static PWA storefront deployed on Cloudflare Workers Static Assets with 8-table Cloudflare D1 migrations, pure-fetch PayPal Orders v2 client, edge pdf-lib generation, and daily Cron digest triggers.',
