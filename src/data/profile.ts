@@ -197,8 +197,9 @@ export const PROJECTS: Project[] = [
     id: 'lamdaa',
     name: 'Lamdaa',
     repoName: 'lamdaa',
-    tagline: 'Community workspace application',
-    summary: 'A community workspace application hosted at its own app shell and domain (see the live link below).',
+    tagline: 'Personalized English-language learning platform with AI-generated lessons and per-student progress tracking',
+    summary:
+      'Lamdaa is a language-learning app built around individualized English study: a teacher dashboard generates and manages each learner\'s curriculum and tracks their level and progress (A1 → B1 and beyond), while an AI pool (Z.AI/GLM, Groq, OpenRouter and Gemini via a Cloudflare proxy) handles AI chat and an adaptive booster, and students sync their learning progress so teachers can review it. Designed for small groups with mixed levels and interests, including native-Spanish and native-Hebrew speakers with matching UI languages.',
     category: 'SaaS & Operations',
     year: '2026',
     repoUrl: 'https://github.com/avivashke/lamdaa',
@@ -206,10 +207,17 @@ export const PROJECTS: Project[] = [
     extras: [{ label: 'GitHub', url: 'https://github.com/avivashke/lamdaa' }],
     accentFrom: '#8b5cf6',
     accentTo: '#ec4899',
-    stack: ['Web app'],
-    highlights: ['Hosted on its own workspace domain'],
-    architecture: 'Separate application deployed on its own domain and app shell.',
-    impact: 'Shown in the portfolio as a linked application.',
+    stack: ['JavaScript', 'Express', 'Cloudflare Workers/Pages Functions', 'Netlify Blobs', 'AI proxy (Z.AI / Groq / OpenRouter / Gemini)', 'WebCrypto password hashing', 'GitHub Actions + Wrangler'],
+    highlights: [
+      'Per-student profiles with CEFR levels, targets, interests and native/UI languages, so content can be adapted to each learner',
+      'AI chat, an adaptive booster and AI-generated curricula routed through a multi-provider proxy (Z.AI, Groq, OpenRouter, Gemini) with keys kept server-side',
+      'Teacher dashboard with authentication, AI-generated curricula and per-student progress tracking; learner sessions signed with server-side secrets',
+      'Automatic WhatsApp reports to parents on a schedule, plus a Cloudflare Pages + Workers deployment via GitHub Actions',
+    ],
+    architecture:
+      'Static public/ frontend served on Cloudflare Pages, an Express API backed by Netlify Blobs for storage, and a Cloudflare Worker proxy for AI calls with secrets kept server-side.',
+    impact:
+      'Shows applied engineering for real classroom use: multi-provider AI routing with secret isolation, per-user data models, and scheduled operational workflows.',
   },
   {
     id: 'jobi-ai',
