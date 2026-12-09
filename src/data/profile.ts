@@ -46,8 +46,8 @@ export interface LeadershipPillar {
 export const PROFILE = {
   name: 'Aviv Ashkenazi',
   initials: 'AA',
-  headline: 'Business & Product Operations Lead · B2B SaaS · GTM Systems & Revenue Analytics',
-  shortTitle: 'Product Ops · B2B Growth · Technical Diagnostics',
+  headline: 'Product Operations & Growth Lead · B2B SaaS · GTM Systems & Revenue Analytics',
+  shortTitle: 'Product Ops · Growth · GTM Systems',
   location: 'Tel Aviv, Israel · Open to Global Remote',
   availability: 'Open to Product Ops, Product Management, Solutions Engineering & Technical Delivery Roles',
   email: 'avivashke95@gmail.com',
@@ -55,10 +55,12 @@ export const PROFILE = {
   phoneHref: 'tel:+972586735953',
   github: 'https://github.com/avivashke',
   githubHandle: '@avivashke',
+  linkedin: 'https://www.linkedin.com/in/aviv-ashkenazi-615661246/',
+  linkedinHandle: 'in/aviv-ashkenazi-615661246',
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
-    'Business & Product Operations Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle — discovery, technical demo, close, onboarding and retention — and I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. Hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript internal tools I ship end to end.',
+    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle — discovery, technical demo, close, onboarding and retention — and I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. Hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript internal tools I ship end to end.',
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
@@ -434,7 +436,7 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: 'Business & Product Operations Lead · Assistant to the CEO',
+    role: 'Product Operations & Growth Lead · Assistant to the CEO',
     company: 'ClaimAI',
     period: '2026 – Present',
     note: 'Tel Aviv, Israel · Started as an outsourced engagement via Pisga Cyber (6 months); now a salaried employee',
@@ -500,7 +502,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       {
         label: 'ClaimAI — From Outsourced Engagement to Salaried Role',
         detail:
-          'Placed at ClaimAI as an embedded Business & Product Operations Lead. The engagement began as outsourcing through Pisga Cyber for six months and became a direct salaried role as Assistant to the CEO.',
+          'Placed at ClaimAI as an embedded Product Operations & Growth Lead. The engagement began as outsourcing through Pisga Cyber for six months and became a direct salaried role as Assistant to the CEO.',
       },
     ],
   },

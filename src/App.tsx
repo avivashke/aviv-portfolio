@@ -11,6 +11,7 @@ import {
   Globe2,
   GraduationCap,
   Layers,
+  Linkedin,
   Mail,
   MapPin,
   Menu,
@@ -262,6 +263,15 @@ export default function App() {
               >
                 <Github className="h-4 w-4" />
                 {PROFILE.githubHandle}
+              </a>
+              <a
+                href={PROFILE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-100 dark:hover:bg-slate-800"
+              >
+                <Linkedin className="h-4 w-4" />
+                LinkedIn
               </a>
               <button
                 type="button"
@@ -842,6 +852,15 @@ export default function App() {
             >
               <Github className="h-4 w-4" />
               GitHub
+            </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-4 py-3 text-sm font-semibold text-white transition hover:bg-slate-700"
+            >
+              <Linkedin className="h-4 w-4" />
+              LinkedIn
             </a>
           </div>
         </section>
