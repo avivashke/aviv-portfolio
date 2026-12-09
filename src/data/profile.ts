@@ -145,7 +145,7 @@ export const PROJECTS: Project[] = [
     repoName: 'claimai-control-center-demo',
     tagline: 'My own build: the client management (CRM) and product management system a B2B insurtech team runs on every day',
     summary:
-      'I built this system from zero for ClaimAI, my employer. It is the internal client management system (CRM) and product management system the team uses daily. It unifies B2B sales pipelines, 360° customer lifecycle tracking, product roadmap and bug Kanban boards, role-based portals, and a generative AI Table Studio. The linked live showcase and public repo run on 100% synthetic sample data stored locally in IndexedDB.',
+      'I built this system from zero for ClaimAI, my employer. It is the internal client management system (CRM) and product management system the team uses daily. It joins B2B sales pipelines, 360° customer lifecycle tracking, product roadmap and bug Kanban boards, role-based portals and a generative AI Table Studio. It also connects to Google Calendar and Gmail, sends WhatsApp messages to clients, books client meetings on its own, and emails daily and weekly manager reports. The linked live showcase and public repo run on 100% synthetic sample data stored locally in IndexedDB.',
     category: 'SaaS & Operations',
     year: '2026',
     featured: true,
@@ -155,18 +155,23 @@ export const PROJECTS: Project[] = [
     extras: [{ label: 'GitHub', url: 'https://github.com/avivashke/claimai-control-center-demo' }],
     accentFrom: '#f59e0b',
     accentTo: '#f97316',
-    stack: ['TypeScript', 'React 19', 'Vite', 'Tailwind CSS', 'Dexie (IndexedDB)', 'Cloudflare Workers & KV', 'Google OAuth 2.0', 'SheetJS'],
+    stack: ['TypeScript', 'React 19', 'Vite', 'Tailwind CSS', 'Dexie (IndexedDB)', 'Cloudflare Workers & KV', 'Google OAuth 2.0', 'Google Calendar API', 'Gmail + Apps Script', 'Google Sheets', 'WhatsApp deep links', 'SheetJS'],
     highlights: [
       'My own system, built from zero: PRD to production, not a ClaimAI product I only use',
+      'Google Calendar integration: two-way events, a day view, owner colors, and free-slot search for client demos',
+      'Gmail integration through a Google Apps Script bridge: sends client email, reads replies, and closes the loop on booked meetings',
+      'Meeting scheduling automation: the client gets the free slots (Sun–Thu, 10:00–12:00 and 13:00–15:00) and books one by a single click',
+      'Automated manager reports: a daily 17:00 email plus weekly product and customer-activity reports, built from notes, status changes and calendar events',
+      'WhatsApp, call and email actions in one click from every client row, the client drawer and the My Day queue',
       'Google Identity Services OAuth 2.0 with granular RBAC (Admin, Editor, Viewer) and live Portal Role Simulator',
       'Local-first IndexedDB persistence via Dexie with Cloudflare Worker / KV cloud note sync for instant UI responsiveness',
       'AI Table Studio ingests Excel/CSV/JSON exports, normalizes columns automatically, and syncs leads to CRM in one click',
       'Dual Table & Kanban product delivery control linking customer accounts directly to tickets, SLAs, and release milestones',
     ],
     architecture:
-      'React 19 + TypeScript SPA hosted on Cloudflare Pages paired with an edge Worker (cloudflare-worker/) for KV state synchronization and optional Express/Docker backend support.',
+      'React 19 + TypeScript SPA hosted on Cloudflare Pages paired with an edge Worker (cloudflare-worker/) for KV state synchronization, plus a Google Apps Script web app that runs in the Gmail account and does the Calendar, Gmail and report work without an OAuth client in the browser.',
     impact:
-      'Directly powers real-world customer operations, sales tracking, and cross-functional product prioritization at ClaimAI.',
+      'Directly powers real-world customer operations, sales tracking, and cross-functional product prioritization at ClaimAI. The automated daily and weekly reports replaced hours of manual status writing every week.',
   },
   {
     id: 'citesignal',
