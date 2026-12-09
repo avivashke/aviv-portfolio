@@ -77,7 +77,7 @@
   </div>
 
   <div class="box">
-    <b>About this portfolio.</b> I build the operating system a B2B company runs on: product specification (PRDs), the engineering agenda, the full client lifecycle, and the internal tools the team works in every day. Each project below is public and verifiable &mdash; live URL and source code for every entry. Client work at ClaimAI is described by role, architecture and aggregate results only; no client code or data is published.
+    <b>About this portfolio.</b> I build the operating system a B2B company runs on: product specification (PRDs), the engineering agenda, the full client lifecycle, and the internal tools the team works in every day. Every project below is public: live URL and source code. ClaimAI is my employer &mdash; my own project there is <b>ClaimAI Control Center</b>. The ClaimAI platform is their product, so I describe my role and the results only; no client code or data is published.
   </div>
 
   <div class="tiles">
@@ -87,34 +87,34 @@
     <div class="tile"><div class="v" style="font-size:11.5pt">EN / HE / ES / AR</div><div class="l">Working Languages</div><div class="d">RTL/LTR product delivery</div></div>
   </div>
 
-  <h2>Flagship Case Study <span class="sm">&mdash; ClaimAI (B2B Insurtech AI SaaS)</span></h2>
+  <h2>Flagship Project <span class="sm">&mdash; ClaimAI Control Center (my own build)</span></h2>
   <div class="card">
     <div class="card-top">
-      <div><h3>ClaimAI Platform <span class="tag">FLAGSHIP</span></h3>
-        <div class="sub">Assistant to the CEO &middot; Business &amp; Product Operations Lead</div></div>
+      <div><h3>ClaimAI Control Center <span class="tag">FLAGSHIP</span></h3>
+        <div class="sub">Internal client &amp; product management system &middot; built by me for my employer</div></div>
     </div>
-    <p><b>Problem.</b> Every claim arrived by email or phone. Intake depended on Google and Microsoft OAuth approvals we could not control, so launch slipped and each claim needed a person to read it.</p>
-    <p><b>Architecture &amp; product solution.</b> I authored the product specification through <b>PRD V7</b> &mdash; an RBAC permission matrix, an omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards, and tiered pay-per-retrieval storage. I then replaced the blocked integration with <b>inbound email parsing</b> on Mailgun and SendGrid <b>JSON webhooks</b>, at zero added licensing cost. An <b>OCR/Vision</b> step classifies appraiser reports and other documents. An LLM step classifies intent, advances the claim state machine, and matches records by license plate, claim ID or phone.</p>
-    <p><b>Business &amp; technical impact.</b> Manual claims handling time fell <b>70&ndash;80%</b>. Time-to-Resolution went from <b>30 minutes to 2 minutes</b>. A KPI layer &mdash; Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate &mdash; turned the roadmap into a measured plan, and enterprise buyers could see their own ROI.</p>
-    <div class="stack"><b>Stack:</b> PRD &amp; RBAC design &middot; OKR / KPI frameworks &middot; Mailgun / SendGrid webhooks &middot; inbound email parsing &middot; OCR/Vision + LLM pipelines &middot; TypeScript &middot; React 19 &middot; Cloudflare Workers &nbsp;&nbsp;|&nbsp;&nbsp; Live demo: claimai-demo.avivashke95.workers.dev</div>
-  </div>
-
-  <h2>Product &amp; Operations Systems</h2>
-  <div class="card">
-    <div class="card-top">
-      <div><h3>ClaimAI Control Center <span class="tag">LIVE</span></h3>
-        <div class="sub">Internal client &amp; product management system</div></div>
-    </div>
-    <p>Built from zero the internal systems the company runs on: a client management system (CRM) and a product management system. Role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones. The public demo runs on synthetic data only.</p>
+    <p>Built from zero the internal systems the company runs on: a client management system (CRM) and a product management system. Role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones.</p>
     <ul>
       <li>Google Identity Services OAuth 2.0 with granular RBAC (Admin, Editor, Viewer) and a live portal role simulator</li>
       <li>Local-first IndexedDB persistence with edge KV sync, so the UI stays fast on weak networks</li>
-      <li>AI Table Studio: imports Excel, CSV or JSON exports, normalizes columns, and syncs leads to the CRM in one click</li>
-      <li>Dual table and Kanban delivery control linking accounts to tickets, SLAs and release milestones</li>
+      <li>AI Table Studio: imports Excel, CSV or JSON exports, normalizes columns and syncs leads to the CRM</li>
     </ul>
-    <div class="stack"><b>Stack:</b> TypeScript &middot; React 19 &middot; Vite &middot; Tailwind CSS &middot; Dexie (IndexedDB) &middot; Cloudflare Workers &amp; KV &middot; Google OAuth 2.0 &middot; SheetJS</div>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; React 19 &middot; Vite &middot; Tailwind CSS &middot; Dexie (IndexedDB) &middot; Cloudflare Workers &amp; KV &middot; Google OAuth 2.0 &middot; SheetJS &nbsp;&nbsp;|&nbsp;&nbsp; Live demo: claimai-demo.avivashke95.workers.dev</div>
   </div>
 
+  <h2>Employer Product <span class="sm">&mdash; the ClaimAI platform I work on (not my own project)</span></h2>
+  <div class="card">
+    <div class="card-top">
+      <div><h3>ClaimAI Platform <span class="tag">EMPLOYER PRODUCT</span></h3>
+        <div class="sub">Business &amp; Product Operations Lead &middot; Assistant to the CEO &mdash; I do not own this codebase</div></div>
+    </div>
+    <p><b>Problem.</b> Every claim arrived by email or phone, and intake waited on Google and Microsoft OAuth approvals we could not control, so launch slipped.</p>
+    <p><b>Architecture &amp; product solution.</b> I authored the product specification through <b>PRD V7</b> &mdash; an RBAC permission matrix, an omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards and tiered pay-per-retrieval storage. I then replaced the blocked integration with <b>inbound email parsing</b> on Mailgun and SendGrid <b>JSON webhooks</b>, at zero added licensing cost, while <b>OCR/Vision</b> and LLM steps classify documents, advance the claim state machine and match records.</p>
+    <p><b>Business &amp; technical impact.</b> Manual claims handling time fell <b>70&ndash;80%</b>, and Time-to-Resolution went from <b>30 minutes to 2 minutes</b>. A KPI layer (Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate) gave buyers visible ROI.</p>
+    <div class="stack"><b>Stack:</b> PRD &amp; RBAC design &middot; OKR / KPI frameworks &middot; Mailgun / SendGrid webhooks &middot; inbound email parsing &middot; OCR/Vision + LLM pipelines &middot; TypeScript &middot; React 19 &middot; Cloudflare Workers</div>
+  </div>
+
+  <h2>More Shipped Products <span class="sm">&mdash; SaaS, commerce and operations systems</span></h2>
   <div class="card">
     <div class="card-top">
       <div><h3>CiteSignal <span class="tag">LIVE</span></h3>

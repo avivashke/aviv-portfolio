@@ -138,12 +138,12 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: 'claimai-platform',
-    name: 'ClaimAI Platform — Flagship Case Study',
+    id: 'claimai-control-center',
+    name: 'ClaimAI Control Center — Flagship Project',
     repoName: 'claimai-control-center-demo',
-    tagline: 'Flagship B2B insurtech AI SaaS: PRD ownership, automated intake and a KPI system that cut claims handling time by 70–80%',
+    tagline: 'My own build: the client management (CRM) and product management system a B2B insurtech team runs on every day',
     summary:
-      'ClaimAI automates insurance claim intake, third-party coverage tracking and multi-tier escalation for insurance agencies, repair shops and enterprise clients. As Business & Product Operations Lead and Assistant to the CEO, I owned the product specification (PRD V7), the RBAC and omni-channel architecture, the automated intake layer, and the metric system that proved customer ROI.',
+      'I built this system from zero for ClaimAI, my employer. It is the internal client management system (CRM) and product management system the team uses daily. It unifies B2B sales pipelines, 360° customer lifecycle tracking, product roadmap and bug Kanban boards, role-based portals, and a generative AI Table Studio. The linked live showcase and public repo run on 100% synthetic sample data stored locally in IndexedDB.',
     category: 'SaaS & Operations',
     year: '2026',
     featured: true,
@@ -153,18 +153,18 @@ export const PROJECTS: Project[] = [
     extras: [{ label: 'GitHub', url: 'https://github.com/avivashke/claimai-control-center-demo' }],
     accentFrom: '#f59e0b',
     accentTo: '#f97316',
-    stack: ['PRD & RBAC Design', 'OKR / KPI Frameworks', 'Mailgun / SendGrid Webhooks', 'Inbound Email Parsing', 'OCR / Vision + LLM Pipelines', 'TypeScript', 'React 19', 'Cloudflare Workers'],
+    stack: ['TypeScript', 'React 19', 'Vite', 'Tailwind CSS', 'Dexie (IndexedDB)', 'Cloudflare Workers & KV', 'Google OAuth 2.0', 'SheetJS'],
     highlights: [
-      'Problem: every claim arrived by email or phone, and intake depended on Google and Microsoft OAuth approvals that blocked launch',
-      'Solution: inbound email parsing on Mailgun and SendGrid JSON webhooks, shipped at zero added licensing cost',
-      'AI layer: OCR/Vision classifies documents such as appraiser reports; LLMs classify intent, move the claim state machine, and match records by license plate, claim ID or phone',
-      'Product layer: PRD V7 with an RBAC permission matrix, omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards and tiered pay-per-retrieval storage',
-      'Measurement: North Star metric, quarterly OKRs and KPIs (Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate) proving ROI to enterprise buyers',
+      'My own system, built from zero: PRD to production, not a ClaimAI product I only use',
+      'Google Identity Services OAuth 2.0 with granular RBAC (Admin, Editor, Viewer) and live Portal Role Simulator',
+      'Local-first IndexedDB persistence via Dexie with Cloudflare Worker / KV cloud note sync for instant UI responsiveness',
+      'AI Table Studio ingests Excel/CSV/JSON exports, normalizes columns automatically, and syncs leads to CRM in one click',
+      'Dual Table & Kanban product delivery control linking customer accounts directly to tickets, SLAs, and release milestones',
     ],
     architecture:
-      'Product and delivery layer on the in-house React 19 + TypeScript control center; intake layer on inbound email webhooks; AI layer combining OCR/Vision document classification with LLM intent and matching services; escalation and coverage tracking driven by a claim state machine. Client code and data stay private.',
+      'React 19 + TypeScript SPA hosted on Cloudflare Pages paired with an edge Worker (cloudflare-worker/) for KV state synchronization and optional Express/Docker backend support.',
     impact:
-      'Manual claims handling time fell 70–80% and Time-to-Resolution went from 30 minutes to 2 minutes, while the platform removed an OAuth launch blocker at zero extra licensing cost.',
+      'Directly powers real-world customer operations, sales tracking, and cross-functional product prioritization at ClaimAI.',
   },
   {
     id: 'citesignal',
@@ -274,33 +274,6 @@ export const PROJECTS: Project[] = [
       'Monorepo split into apps/web (React PWA on Cloudflare Pages), apps/api (Hono Worker backed by D1, R2, KV & Workers AI), packages/shared (Zod schemas, AES-GCM/HMAC-SHA256 Web Crypto, DOCX/PDF/TXT parsers & diff engine), apps/mail-script (Google Apps Script), and apps/wa-bridge.',
     impact:
       'Demonstrates full-stack AI systems architecture, strict privacy & compliance engineering, and zero-cost serverless resilience.',
-  },
-  {
-    id: 'claimai-control-center',
-    name: 'ClaimAI Control Center',
-    repoName: 'claimai-control-center-demo',
-    tagline: 'Unified B2B CRM, product delivery control center & AI spreadsheet studio (Public Demo)',
-    summary:
-      'Built for ClaimAI to unify B2B sales pipelines, 360° customer lifecycle tracking, product roadmap/bug Kanban boards, role-based portals, and a generative AI Table Studio. The linked live showcase & public repo run on 100% synthetic sample data stored locally in IndexedDB.',
-    category: 'SaaS & Operations',
-    year: '2026',
-    featured: true,
-    repoUrl: 'https://github.com/avivashke/claimai-control-center-demo',
-    liveUrl: 'https://claimai-demo.avivashke95.workers.dev',
-    extras: [{ label: 'GitHub', url: 'https://github.com/avivashke/claimai-control-center-demo' }],
-    accentFrom: '#f59e0b',
-    accentTo: '#f97316',
-    stack: ['TypeScript', 'React 19', 'Vite', 'Tailwind CSS', 'Dexie (IndexedDB)', 'Cloudflare Workers & KV', 'Google OAuth 2.0', 'SheetJS'],
-    highlights: [
-      'Google Identity Services OAuth 2.0 with granular RBAC (Admin, Editor, Viewer) and live Portal Role Simulator',
-      'Local-first IndexedDB persistence via Dexie with Cloudflare Worker / KV cloud note sync for instant UI responsiveness',
-      'AI Table Studio ingests Excel/CSV/JSON exports, normalizes columns automatically, and syncs leads to CRM in one click',
-      'Dual Table & Kanban product delivery control linking customer accounts directly to tickets, SLAs, and release milestones',
-    ],
-    architecture:
-      'React 19 + TypeScript SPA hosted on Cloudflare Pages paired with an edge Worker (cloudflare-worker/) for KV state synchronization and optional Express/Docker backend support.',
-    impact:
-      'Directly powers real-world customer operations, sales tracking, and cross-functional product prioritization at ClaimAI.',
   },
   {
     id: 'alta-capital',
