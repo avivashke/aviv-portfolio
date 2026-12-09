@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aviv Ashkenazi — Portfolio</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1a1a1a;
+         font-size: 8.4pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 210mm; height: 297mm; padding: 12mm 13mm 14mm 13mm; position: relative; overflow: hidden;
+           page-break-after: always; }
+  .sheet:last-child { page-break-after: auto; }
+  .foot { position: absolute; left: 13mm; right: 13mm; bottom: 7mm; display: flex; justify-content: space-between;
+          border-top: 1px solid #d5dbe6; padding-top: 3px; font-size: 6.9pt; color: #6b7280; }
+  .foot b { color: #2f5fb3; }
+  .head { display: flex; justify-content: space-between; gap: 8mm; align-items: flex-start; }
+  h1 { font-size: 22pt; color: #16233f; margin: 0 0 2px 0; font-weight: 800; letter-spacing: .4px; }
+  .role { font-size: 8.4pt; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+  .role span { color: #2f5fb3; }
+  .meta { font-size: 7.6pt; color: #333; margin: 1px 0; }
+  .meta b { color: #1b3b7a; }
+  .photo { width: 24mm; height: 24mm; border-radius: 50%; object-fit: cover; }
+  .box { border-left: 3px solid #2f5fb3; background: #f4f7fc; padding: 6px 9px; margin: 8px 0 9px 0; font-size: 7.9pt; }
+  .box b { color: #16233f; }
+  .tiles { display: flex; gap: 6px; margin: 0 0 10px 0; }
+  .tile { flex: 1; border: 1px solid #dbe2ee; border-radius: 4px; padding: 6px 4px; text-align: center; background: #fff; }
+  .tile .v { font-size: 15pt; font-weight: 800; color: #16233f; line-height: 1.05; }
+  .tile .l { font-size: 7pt; font-weight: 700; color: #2f5fb3; margin-top: 1px; }
+  .tile .d { font-size: 6.4pt; color: #6b7280; }
+  h2 { font-size: 8.4pt; text-transform: uppercase; letter-spacing: .9px; color: #16233f;
+       border-bottom: 1.5px solid #2f5fb3; padding-bottom: 2px; margin: 9px 0 5px 0; font-weight: 800; }
+  h2 .sm { font-weight: 500; letter-spacing: 0; text-transform: none; color: #6b7280; font-size: 7.2pt; }
+  .card { border: 1px solid #dde3ee; border-radius: 4px; padding: 7px 9px; margin-bottom: 6px; }
+  .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .card h3 { font-size: 9pt; margin: 0; color: #16233f; font-weight: 800; }
+  .card .sub { font-size: 7.3pt; color: #2f5fb3; font-weight: 700; }
+  .tag { display: inline-block; font-size: 6.3pt; font-weight: 700; color: #166534; background: #dcfce7;
+         border-radius: 8px; padding: 1px 5px; margin-left: 4px; vertical-align: 1px; }
+  .card p { margin: 3px 0 3px 0; font-size: 7.8pt; }
+  .card ul { margin: 2px 0 3px 4mm; padding: 0; }
+  .card li { margin-bottom: 1.6px; font-size: 7.7pt; }
+  .stack { font-size: 6.7pt; color: #6b7280; border-top: 1px dashed #e2e8f2; padding-top: 3px; margin-top: 3px; }
+  .stack b { color: #2f5fb3; }
+  .job { margin-bottom: 6px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 5mm; }
+  .job-role { font-weight: 800; font-size: 8.3pt; }
+  .job-role span { color: #2f5fb3; }
+  .job-right { font-size: 7.3pt; color: #333; white-space: nowrap; }
+  .job-note { font-style: italic; color: #5b6270; font-size: 7.1pt; margin: 0 0 2px 0; }
+  ul { margin: 0 0 0 4.2mm; padding: 0; }
+  li { margin-bottom: 1.9px; }
+  li::marker { color: #2f5fb3; }
+  .cols { display: flex; gap: 7mm; }
+  .cols > div { flex: 1; }
+  .skill { margin-bottom: 4px; }
+  .skill b { color: #16233f; font-size: 7.9pt; }
+  .skill div { font-size: 7.6pt; color: #333; }
+  .edu { margin-bottom: 2.4px; font-size: 7.8pt; }
+  .edu b { color: #16233f; }
+  .edu span { color: #555; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="sheet">
+  <div class="head">
+    <div>
+      <h1>AVIV ASHKENAZI</h1>
+      <div class="role">Business &amp; Product Operations Lead <span>&middot; B2B SaaS &middot; GTM Systems &amp; Revenue Analytics</span> &nbsp;|&nbsp; Portfolio &middot; CV Companion</div>
+      <div class="meta"><b>Location:</b> Tel Aviv, Israel (Open to Global Remote) &nbsp;|&nbsp; <b>Phone:</b> 058-673-5953 &nbsp;|&nbsp; <b>Email:</b> avivashke95@gmail.com</div>
+      <div class="meta"><b>Live portfolio:</b> aviv-ashkenazi-portfolio.avivashke95.workers.dev &nbsp;|&nbsp; <b>GitHub:</b> github.com/avivashke</div>
+    </div>
+    <img class="photo" src="../public/avatar.jpg" alt="">
+  </div>
+
+  <div class="box">
+    <b>About this portfolio.</b> I build the operating system a B2B company runs on: product specification (PRDs), the engineering agenda, the full client lifecycle, and the internal tools the team works in every day. Each project below is public and verifiable &mdash; live URL and source code for every entry. Client work at ClaimAI is described by role, architecture and aggregate results only; no client code or data is published.
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><div class="v">11</div><div class="l">Shipped Apps</div><div class="d">End-to-End Spec &rarr; Production</div></div>
+    <div class="tile"><div class="v">10</div><div class="l">Live on Cloudflare</div><div class="d">Workers / Pages / D1 / KV / AI</div></div>
+    <div class="tile"><div class="v">100%</div><div class="l">Public Repos</div><div class="d">Code, architecture &amp; decisions</div></div>
+    <div class="tile"><div class="v" style="font-size:11.5pt">EN / HE / ES / AR</div><div class="l">Working Languages</div><div class="d">RTL/LTR product delivery</div></div>
+  </div>
+
+  <h2>Flagship Case Study <span class="sm">&mdash; ClaimAI (B2B Insurtech AI SaaS)</span></h2>
+  <div class="card">
+    <div class="card-top">
+      <div><h3>ClaimAI Platform <span class="tag">FLAGSHIP</span></h3>
+        <div class="sub">Assistant to the CEO &middot; Business &amp; Product Operations Lead</div></div>
+    </div>
+    <p><b>Problem.</b> Every claim arrived by email or phone. Intake depended on Google and Microsoft OAuth approvals we could not control, so launch slipped and each claim needed a person to read it.</p>
+    <p><b>Architecture &amp; product solution.</b> I authored the product specification through <b>PRD V7</b> &mdash; an RBAC permission matrix, an omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards, and tiered pay-per-retrieval storage. I then replaced the blocked integration with <b>inbound email parsing</b> on Mailgun and SendGrid <b>JSON webhooks</b>, at zero added licensing cost. An <b>OCR/Vision</b> step classifies appraiser reports and other documents. An LLM step classifies intent, advances the claim state machine, and matches records by license plate, claim ID or phone.</p>
+    <p><b>Business &amp; technical impact.</b> Manual claims handling time fell <b>70&ndash;80%</b>. Time-to-Resolution went from <b>30 minutes to 2 minutes</b>. A KPI layer &mdash; Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate &mdash; turned the roadmap into a measured plan, and enterprise buyers could see their own ROI.</p>
+    <div class="stack"><b>Stack:</b> PRD &amp; RBAC design &middot; OKR / KPI frameworks &middot; Mailgun / SendGrid webhooks &middot; inbound email parsing &middot; OCR/Vision + LLM pipelines &middot; TypeScript &middot; React 19 &middot; Cloudflare Workers &nbsp;&nbsp;|&nbsp;&nbsp; Live demo: claimai-demo.avivashke95.workers.dev</div>
+  </div>
+
+  <h2>Product &amp; Operations Systems</h2>
+  <div class="card">
+    <div class="card-top">
+      <div><h3>ClaimAI Control Center <span class="tag">LIVE</span></h3>
+        <div class="sub">Internal client &amp; product management system</div></div>
+    </div>
+    <p>Built from zero the internal systems the company runs on: a client management system (CRM) and a product management system. Role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones. The public demo runs on synthetic data only.</p>
+    <ul>
+      <li>Google Identity Services OAuth 2.0 with granular RBAC (Admin, Editor, Viewer) and a live portal role simulator</li>
+      <li>Local-first IndexedDB persistence with edge KV sync, so the UI stays fast on weak networks</li>
+      <li>AI Table Studio: imports Excel, CSV or JSON exports, normalizes columns, and syncs leads to the CRM in one click</li>
+      <li>Dual table and Kanban delivery control linking accounts to tickets, SLAs and release milestones</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; React 19 &middot; Vite &middot; Tailwind CSS &middot; Dexie (IndexedDB) &middot; Cloudflare Workers &amp; KV &middot; Google OAuth 2.0 &middot; SheetJS</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>CiteSignal <span class="tag">LIVE</span></h3>
+        <div class="sub">AI visibility (GEO) &amp; indexed PR distribution SaaS</div></div>
+    </div>
+    <p>Full-stack SaaS that audits live websites for AI crawler readiness (GPTBot, PerplexityBot, ClaudeBot, Google-Extended), drafts five tailored PR previews with Gemini 2.5 Flash, takes global multi-currency payments, and tracks citations across AI answer engines.</p>
+    <ul>
+      <li>Live HTML, JSON-LD, OpenGraph and robots.txt audit that computes a four-pillar 0&ndash;100 GEO readiness score</li>
+      <li>Resilient article pipeline: Gemini, then a free web LLM, then a deterministic template fallback</li>
+      <li>Zero-SDK PayPal Orders v2 checkout (cards and PayPal) with server-authoritative capture in six D1 tables</li>
+      <li>Full SEO/GEO architecture: llms.txt, JSON-LD entity graph, pillar pages, and daily email digests</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; Hono &middot; Cloudflare Workers &middot; D1 &middot; PayPal Orders v2 &middot; Gemini 2.5 Flash &middot; Resend &middot; Cron Triggers</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>ColomBase <span class="tag">LIVE</span></h3><div class="sub">Trilingual verified expat services marketplace</div></div>
+    </div>
+    <p>Two-sided marketplace connecting international nomads and relocating expats with verified local providers in Medellin: first-party auth, escrow bookings, provider onboarding and admin KPIs.</p>
+    <ul>
+      <li>EN / ES / HE experience with native RTL layout and six-filter directory search</li>
+      <li>PBKDF2 password hashing, HMAC sessions, magic links and GDPR export on a 17-table D1 schema</li>
+      <li>Playwright end-to-end suite and architecture decision records</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Next.js 15 &middot; React 19 &middot; TypeScript &middot; Cloudflare Pages &middot; D1 &middot; Playwright &middot; Vitest</div>
+  </div>
+
+  <div class="foot"><div>Aviv Ashkenazi &nbsp;&middot;&nbsp; Product &amp; Business Operations Portfolio (Dec 2026)</div><div><b>aviv-ashkenazi-portfolio.avivashke95.workers.dev</b></div></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="sheet">
+  <h2>Selected Engineering Projects <span class="sm">&mdash; AI agents, data and real-time systems</span></h2>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Jobi AI <span class="tag">LIVE</span></h3><div class="sub">Privacy-first bilingual AI job-application agent</div></div>
+    </div>
+    <p>TypeScript monorepo with a grounded career coach, a multi-provider free LLM router, local PII redaction, a verified CV knowledge base with cross-document conflict detection, and a human-in-the-loop approval bridge.</p>
+    <ul>
+      <li>Multi-provider LLM router (Workers AI, Gemini, Groq, OpenRouter, Ollama) with quota backoff and schema repair retries</li>
+      <li>PII redaction strips emails, phone numbers, IDs and addresses before any external request</li>
+      <li>Full Hebrew (RTL) and English (LTR) UI with bilingual truthfulness evaluations</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; React &middot; Hono &middot; Cloudflare Workers &middot; D1 / R2 / KV &middot; Workers AI &middot; Zod</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>VS Shifts <span class="tag">LIVE</span></h3><div class="sub">Workforce scheduling &amp; labor-compliance engine</div></div>
+    </div>
+    <p>Bilingual (EN/HE + RTL) workforce operations platform built from real 24/7 support and NOC scheduling needs: coverage grid, compliance checks, one-click auto-scheduler, shift swaps, PTO approvals and payroll analytics.</p>
+    <ul>
+      <li>Compliance engine blocks double-booked and PTO shifts, and flags min-rest, overtime and consecutive-day breaches</li>
+      <li>Smart auto-scheduler fills coverage gaps with fair-load balancing; overtime payroll ledger and safe Excel export</li>
+      <li>Unit-tested scheduling and payroll logic, IS 5568 / Amendment 13 accessibility</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> React 18 &middot; Vite &middot; Tailwind CSS &middot; Recharts &middot; SheetJS &middot; Vitest &middot; Cloudflare Workers</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Quietfold <span class="tag">LIVE</span></h3><div class="sub">Global printable &amp; print-on-demand commerce platform</div></div>
+    </div>
+    <p>Dual-fulfillment e-commerce PWA: instant A4 and US Letter PDFs generated at the edge, plus printed editions. Includes an admin command center, a three-tier AI merchandising studio, and daily digests.</p>
+    <ul>
+      <li>Zero-SDK PayPal Orders v2 checkout across USD, EUR and GBP with server-side capture in D1</li>
+      <li>Edge PDF generation with HMAC-signed download links, bundles, promo codes and shipping estimates</li>
+      <li>First-party D1 analytics, automated Pinterest publishing, and an installable PWA storefront</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; Hono &middot; Cloudflare Workers &middot; D1 &middot; PayPal Orders v2 &middot; pdf-lib &middot; Gemini 2.5 Flash &middot; PWA</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Lamdaa <span class="tag">LIVE</span></h3><div class="sub">Personalized English-learning platform</div></div>
+    </div>
+    <p>A teacher dashboard generates and manages each learner's curriculum and tracks level and progress (A1 to B1 and beyond). AI chat, an adaptive booster and AI-generated curricula run through a multi-provider proxy with keys kept server-side. Parents receive scheduled WhatsApp reports.</p>
+    <ul>
+      <li>Per-student profiles with CEFR levels, targets, interests and native/UI languages</li>
+      <li>Multi-provider AI routing (Z.AI, Groq, OpenRouter, Gemini) behind a Cloudflare Worker proxy</li>
+      <li>Signed learner sessions, hashed passwords, and scheduled parent reports via GitHub Actions</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> JavaScript &middot; Express &middot; Cloudflare Pages Functions &middot; Netlify Blobs &middot; AI proxy &middot; WebCrypto &middot; GitHub Actions</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Wan2GP Studio</h3><div class="sub">AI video batch pipeline &amp; motion-graphics studio</div></div>
+    </div>
+    <p>Two-track media system: a faceless short-video batch pipeline on Cloudflare Workers AI, plus a code-driven motion-graphics engine with 60fps canvas preview and local Python/FFmpeg rendering.</p>
+    <ul>
+      <li>Edge script and prompt generation with Workers AI, plus bring-your-own-key Claude, OpenAI and Gemini</li>
+      <li>YouTube Data API v3 connect and spaced auto-publishing; daily summary alerts</li>
+      <li>Hebrew and English voiceover with full RTL BiDi support</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> JavaScript &middot; Cloudflare Workers AI &middot; Node.js &middot; Python &middot; FFmpeg &middot; YouTube API v3</div>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Alta Capital</h3><div class="sub">Agent-run quantitative research &amp; backtesting desk</div></div>
+    </div>
+    <p>Five autonomous research desks discover strategies, run fee and slippage-aware backtests, validate parameters with walk-forward windows and Monte Carlo, and export bot code for six trading platforms.</p>
+    <ul>
+      <li>Scheduled research cycles on Cloudflare Cron with D1 as the single source of truth</li>
+      <li>Execution cost model with maker/taker fees, spread and volatility-adjusted impact</li>
+      <li>AI fallback chain across worker pools, Workers AI and in-browser WebGPU</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> JavaScript &middot; Cloudflare Workers &middot; D1 &middot; Workers AI &middot; Cron Triggers &middot; WebLLM &middot; Docker</div>
+  </div>
+
+  <div class="foot"><div>Aviv Ashkenazi &nbsp;&middot;&nbsp; Product &amp; Business Operations Portfolio (Dec 2026)</div><div><b>aviv-ashkenazi-portfolio.avivashke95.workers.dev</b></div></div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="sheet">
+  <h2>More Engineering Work</h2>
+  <div class="card">
+    <div class="card-top">
+      <div><h3>Guitar Pro <span class="tag">LIVE</span></h3><div class="sub">Chord-sheet parser, OCR studio &amp; play-along trainer</div></div>
+    </div>
+    <p>Import songs from PDF, DOCX, TXT, ChordPro or phone photos, inspect voicings and theory, transpose on the fly, and practise against a synchronized chord timeline.</p>
+    <ul>
+      <li>PDF geometry engine rebuilds two-column layouts and strips repeating headers</li>
+      <li>Client-side OCR preprocessing: deskew, upscale, contrast stretch and binarize before recognition</li>
+      <li>Automated edge CI/CD with live health checks</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; React 19 &middot; Hono &middot; Cloudflare Workers &middot; D1 &middot; pdfjs-dist &middot; Tesseract.js</div>
+  </div>
+
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-role">Business &amp; Product Operations Lead &middot; Assistant to the CEO &nbsp;<span>| ClaimAI</span></div>
+      <div class="job-right">Tel Aviv, Israel &nbsp;&middot;&nbsp; 2026 &ndash; Present</div>
+    </div>
+    <div class="job-note">B2B Insurtech AI SaaS &middot; started as an outsourced engagement via Pisga Cyber (6 months); now a salaried employee</div>
+    <ul>
+      <li><b>Authored</b> the ClaimAI CRM product specification through PRD V7: RBAC permission matrix, omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards, and tiered pay-per-retrieval storage and retention models. Own the engineering priority queue and sprint backlog.</li>
+      <li><b>Architected and shipped</b> inbound email parsing on Mailgun and SendGrid JSON webhooks, removing the Google and Microsoft OAuth dependency that blocked intake and launch &mdash; at zero added licensing cost.</li>
+      <li><b>Engineered</b> an OCR/Vision + LLM pipeline: document classification for appraiser reports, intent classification, claim state-machine updates, and record matching by license plate, claim ID or phone. Manual handling time fell 70%&ndash;80%.</li>
+      <li><b>Established</b> the data-driven product function: North Star metric, quarterly OKRs, and product KPIs. Drove Time-to-Resolution from 30 minutes to 2 minutes.</li>
+      <li><b>Owned</b> the end-to-end B2B lifecycle for agencies, repair shops and enterprise buyers &mdash; demos, scoping, pricing and terms, billing, onboarding and escalation &mdash; as the direct bridge between clients, R&amp;D and the CEO.</li>
+      <li><b>Built from zero</b> the internal client management system (CRM) and product management system the company runs on, published as ClaimAI Control Center.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-role">Programming &amp; Systems Instructor &middot; Business Development &nbsp;<span>| Pisga Cyber</span></div>
+      <div class="job-right">Israel &nbsp;&middot;&nbsp; 2023 &ndash; Present</div>
+    </div>
+    <ul>
+      <li><b>Delivered</b> a full school year of the government programming curriculum in schools in central Israel: software development, system administration and web applications.</li>
+      <li><b>Acquired two organizational clients</b> through independent outbound, discovery and pitching: Future Project and ClaimAI.</li>
+      <li><b>Led delivery</b> of Future Project, a university-preparation center for refugee high-school graduates in south Tel Aviv.</li>
+      <li><b>Placed at ClaimAI</b> as an embedded Business &amp; Product Operations Lead; the engagement began as outsourcing and became a direct salaried role.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-role">Technical Support Engineer &nbsp;<span>| VoiceSpin</span></div>
+      <div class="job-right">Tel Aviv, Israel &nbsp;&middot;&nbsp; 2023 &ndash; 2024</div>
+    </div>
+    <ul>
+      <li><b>Diagnosed</b> Tier-2/3 enterprise incidents using SQL queries, log analysis, Kibana and Grafana dashboards.</li>
+      <li><b>Troubleshot</b> Linux production environments, network bottlenecks and Asterisk-based VoIP PBX infrastructure.</li>
+      <li><b>Designed</b> conversational AI bots, Bash automation, and SQL/JasperReports customer dashboards; builder of the VS Shifts platform.</li>
+      <li><b>Delivered</b> live architecture demos, workshops and onboarding for enterprise accounts.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div class="job-role">Web Development &amp; Digital Operations &nbsp;<span>| Four Beat Association</span></div>
+      <div class="job-right">Israel &nbsp;&middot;&nbsp; 2022 &ndash; 2023</div>
+    </div>
+    <ul>
+      <li><b>Led</b> web development, site performance and operational infrastructure for a social-impact enterprise, and streamlined internal digital workflows.</li>
+    </ul>
+  </div>
+
+  <h2>Skills &amp; Focus Areas</h2>
+  <div class="cols">
+    <div>
+      <div class="skill"><b>Product specification &amp; R&amp;D agenda</b>
+        <div>PRD authoring &middot; RBAC design &middot; omni-channel product &middot; priority queue and sprint backlog &middot; release verification &middot; UX and usage analysis</div></div>
+      <div class="skill"><b>Executive partnering, sales &amp; acquisition</b>
+        <div>Assistant to the CEO &middot; technical pre-sales demos &middot; solution scoping &middot; negotiation and closing &middot; pricing, billing and collections</div></div>
+    </div>
+    <div>
+      <div class="skill"><b>Customer lifecycle, RevOps &amp; GTM</b>
+        <div>End-to-end account ownership &middot; enterprise IT and security reviews &middot; onboarding and enablement &middot; in-house CRM and lead tracking &middot; BI dashboards</div></div>
+      <div class="skill"><b>Data, diagnostics &amp; delivery</b>
+        <div>North Star, OKRs and KPIs &middot; SQL analytics &middot; logs (Kibana, Grafana) &middot; API and webhook integrations &middot; inbound email parsing &middot; OCR/Vision and LLM pipelines &middot; React/TypeScript &middot; Cloudflare Workers</div></div>
+    </div>
+  </div>
+
+  <h2>Education &amp; Training</h2>
+  <div class="edu"><b>Data Analytics Certification</b> <span>&mdash; Elevation (In Progress) &middot; SQL analytics, data modeling, BI reporting and business decision systems</span></div>
+  <div class="edu"><b>System Administration &amp; Mainframe Training</b> <span>&mdash; Bluetech Education (2024) &middot; Linux administration, networking, server diagnostics and infrastructure operations</span></div>
+  <div class="edu"><b>Capital Market Technical Analysis</b> <span>&mdash; Ganalyst (Completed) &middot; quantitative chart structure, market cycles and risk-managed strategy design</span></div>
+
+  <div class="foot"><div>Aviv Ashkenazi &nbsp;&middot;&nbsp; avivashke95@gmail.com &nbsp;&middot;&nbsp; 058-673-5953</div><div><b>github.com/avivashke</b></div></div>
+</div>
+
+</body>
+</html>
