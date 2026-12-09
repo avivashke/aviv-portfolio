@@ -46,7 +46,7 @@ export interface LeadershipPillar {
 export const PROFILE = {
   name: 'Aviv Ashkenazi',
   initials: 'AA',
-  headline: 'Technical Product & Operations Lead · B2B Growth, R&D Agenda & AI-Native Delivery',
+  headline: 'Business & Product Operations Lead · B2B SaaS · GTM Systems & Revenue Analytics',
   shortTitle: 'Product Ops · B2B Growth · Technical Diagnostics',
   location: 'Tel Aviv, Israel · Open to Global Remote',
   availability: 'Open to Product Ops, Product Management, Solutions Engineering & Technical Delivery Roles',
@@ -58,11 +58,11 @@ export const PROFILE = {
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
-    'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and deep technical fluency. Grounded in a real coding and systems background, I fluently read and navigate production codebases, troubleshoot complex issues directly through system logs and SQL databases, and leverage modern AI-assisted workflows to architect, launch, and continuously maintain end-to-end cloud applications.',
+    'Business & Product Operations Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle — discovery, technical demo, close, onboarding and retention — and I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. Hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript internal tools I ship end to end.',
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
-    { value: '10', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 8 Live on Cloudflare' },
+    { value: '11', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 10 Live on Cloudflare' },
     { value: 'DB+Logs', label: 'Hands-On Diagnostics', detail: 'Code Reading, SQL, Kibana & Grafana' },
   ],
   languages: [
@@ -137,6 +137,35 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'claimai-platform',
+    name: 'ClaimAI Platform — Flagship Case Study',
+    repoName: 'claimai-control-center-demo',
+    tagline: 'Flagship B2B insurtech AI SaaS: PRD ownership, automated intake and a KPI system that cut claims handling time by 70–80%',
+    summary:
+      'ClaimAI automates insurance claim intake, third-party coverage tracking and multi-tier escalation for insurance agencies, repair shops and enterprise clients. As Business & Product Operations Lead and Assistant to the CEO, I owned the product specification (PRD V7), the RBAC and omni-channel architecture, the automated intake layer, and the metric system that proved customer ROI.',
+    category: 'SaaS & Operations',
+    year: '2026',
+    featured: true,
+    isNew: true,
+    repoUrl: 'https://github.com/avivashke/claimai-control-center-demo',
+    liveUrl: 'https://claimai-demo.avivashke95.workers.dev',
+    extras: [{ label: 'GitHub', url: 'https://github.com/avivashke/claimai-control-center-demo' }],
+    accentFrom: '#f59e0b',
+    accentTo: '#f97316',
+    stack: ['PRD & RBAC Design', 'OKR / KPI Frameworks', 'Mailgun / SendGrid Webhooks', 'Inbound Email Parsing', 'OCR / Vision + LLM Pipelines', 'TypeScript', 'React 19', 'Cloudflare Workers'],
+    highlights: [
+      'Problem: every claim arrived by email or phone, and intake depended on Google and Microsoft OAuth approvals that blocked launch',
+      'Solution: inbound email parsing on Mailgun and SendGrid JSON webhooks, shipped at zero added licensing cost',
+      'AI layer: OCR/Vision classifies documents such as appraiser reports; LLMs classify intent, move the claim state machine, and match records by license plate, claim ID or phone',
+      'Product layer: PRD V7 with an RBAC permission matrix, omni-channel hub (WhatsApp, Email, VoIP), admin BI dashboards and tiered pay-per-retrieval storage',
+      'Measurement: North Star metric, quarterly OKRs and KPIs (Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate) proving ROI to enterprise buyers',
+    ],
+    architecture:
+      'Product and delivery layer on the in-house React 19 + TypeScript control center; intake layer on inbound email webhooks; AI layer combining OCR/Vision document classification with LLM intent and matching services; escalation and coverage tracking driven by a claim state machine. Client code and data stay private.',
+    impact:
+      'Manual claims handling time fell 70–80% and Time-to-Resolution went from 30 minutes to 2 minutes, while the platform removed an OAuth launch blocker at zero extra licensing cost.',
+  },
   {
     id: 'citesignal',
     name: 'CiteSignal',
@@ -432,38 +461,43 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: 'Business & Product Operations Lead',
+    role: 'Business & Product Operations Lead · Assistant to the CEO',
     company: 'ClaimAI',
     period: '2026 – Present',
-    note: 'Tel Aviv, Israel · Outsourced strategic engagement via Pisga Cyber',
+    note: 'Tel Aviv, Israel · Started as an outsourced engagement via Pisga Cyber (6 months); now a salaried employee',
     linkedProjectId: 'claimai-control-center',
     summary:
-      'Trusted operational partner to the CEO owning product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, and internal CRM architecture.',
+      'Assistant to the CEO and owner of product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, and the internal client and product management systems.',
     bullets: [
       {
         label: 'Product Specification & Development Agenda Ownership',
         detail:
-          'Own the engineering priority queue and sprint backlog; conduct proactive UX and usage-behavior analysis to translate client needs into structured PRDs, feature specifications, and release priorities with R&D.',
+          'Authored the ClaimAI CRM product specification through PRD V7: an RBAC permission matrix, an omni-channel hub (WhatsApp, Email, VoIP), dynamic admin BI dashboards, and tiered pay-per-retrieval storage and retention models. Own the engineering priority queue and sprint backlog.',
       },
       {
-        label: 'Executive Partnering',
+        label: 'Automated Intake Without OAuth Dependencies',
         detail:
-          'Operate directly alongside the CEO as a trusted operational partner—aligning commercial goals, enterprise client commitments, and cross-functional engineering focus.',
+          'Architected and shipped inbound email parsing on Mailgun and SendGrid JSON webhooks, removing the Google and Microsoft OAuth dependency that blocked intake and launch — at zero added licensing cost.',
       },
       {
-        label: 'B2B Sales, Negotiation & Revenue Ownership',
+        label: 'OCR/Vision + LLM Claims Pipeline',
         detail:
-          'Lead B2B discovery meetings, technical pre-sales demos, commercial negotiations, pricing/terms alignment, growth email campaigns, and billing & collections to grow and protect revenue.',
+          'Engineered a document and language pipeline: OCR/Vision classifies appraiser reports and other claim documents, and LLMs classify intent, advance the claim status state machine, and match records by license plate, claim ID or phone. Manual claims handling time fell 70%–80%.',
       },
       {
-        label: 'Customer Relationships & Log/DB Troubleshooting',
+        label: 'Data-Driven Product Culture: OKRs & KPIs',
         detail:
-          'Own the full client lifecycle—coordinating enterprise IT & cybersecurity integration reviews, hands-on onboarding, diagnosing issues directly via production logs and SQL databases, proactive feature rollouts, and training/managing the retention team.',
+          'Defined the North Star metric, quarterly OKRs, and granular product KPIs — Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate — and drove Time-to-Resolution from 30 minutes to 2 minutes.',
       },
       {
-        label: 'Internal CRM & AI-Assisted App Delivery',
+        label: 'End-to-End B2B Lifecycle & GTM',
         detail:
-          'Architected, shipped, and continuously maintain ClaimAI’s smart internal CRM & delivery control center (ClaimAI Control Center) alongside HubSpot/RevOps workflows unifying sales, onboarding, and R&D delivery.',
+          'Own the full journey for insurance agencies, repair shops and enterprise decision-makers: technical product demos, solution scoping, pricing and terms, billing and collections, onboarding, and executive escalation — as the direct bridge between clients, R&D and the CEO.',
+      },
+      {
+        label: 'Internal Client & Product Management Systems',
+        detail:
+          'Built from zero the internal systems the company now runs on — a client management system (CRM) and a product management system — shipped as ClaimAI Control Center and published in the portfolio: role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones.',
       },
     ],
   },
@@ -473,27 +507,27 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: '2023 – Present',
     note: 'Israel',
     summary:
-      'Independently driving B2B client acquisition and community projects alongside delivering hands-on programming, web development, and systems instruction.',
+      'Taught a full school year of the government programming curriculum in schools in central Israel, then moved into business development: acquired two organizational clients and led delivery on both.',
     bullets: [
       {
-        label: 'Independent Client Acquisition & Business Development',
+        label: 'Technical Instruction — One Full School Year',
         detail:
-          'Prospected, pitched, and acquired new organizational clients and partnerships—leading end-to-end project delivery including Future Project, a university-preparation center for refugee high-school graduates in South Tel Aviv.',
+          'Delivered a full school year of the government programming curriculum in schools in central Israel, covering software development, system administration, and web applications, with custom interactive training materials for each class.',
       },
       {
-        label: 'Technical Curriculum & Systems Instruction',
+        label: 'B2B Client Acquisition — Two Clients Closed',
         detail:
-          'Instructed a government programming curriculum in schools covering software development, system administration, and web applications.',
+          'Prospected, pitched and closed two organizational clients: Future Project and ClaimAI. Both engagements started from my own outbound and discovery work.',
       },
       {
-        label: 'Interactive Training & Enablement',
+        label: 'Future Project — University Preparation Center',
         detail:
-          'Created custom interactive training materials that translate complex architectural concepts and system workflows into hands-on exercises.',
+          'Led end-to-end delivery of Future Project, a university-preparation center for refugee high-school graduates in south Tel Aviv: scope, curriculum, staffing and operations.',
       },
       {
-        label: 'Embedded Operations Leadership',
+        label: 'ClaimAI — From Outsourced Engagement to Salaried Role',
         detail:
-          'Represent Pisga Cyber as an embedded Business & Product Operations Lead for ClaimAI.',
+          'Placed at ClaimAI as an embedded Business & Product Operations Lead. The engagement began as outsourcing through Pisga Cyber for six months and became a direct salaried role as Assistant to the CEO.',
       },
     ],
   },
@@ -565,7 +599,7 @@ export const SKILL_GROUPS = [
       },
       {
         title: 'Customer Lifecycle & RevOps',
-        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Retention Team Leadership', 'HubSpot & Custom CRM', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
+        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Retention Team Leadership', 'Custom CRM & Product Management Systems', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
       },
     ],
   },
