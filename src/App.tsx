@@ -399,7 +399,7 @@ export default function App() {
               <p className="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
                 Architected, launched, and continuously updated end-to-end using my coding foundation and
                 modern AI-assisted development workflows. All {PROJECTS.length} repositories are public and MIT-licensed,
-                with {liveCount} live right now on Cloudflare—click any card for an architecture deep dive.
+                with {liveCount} live right now on Cloudflare-click any card for an architecture deep dive.
               </p>
             </div>
           </div>
@@ -770,7 +770,7 @@ export default function App() {
               Languages
             </div>
             <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">
-              Multilingual communication across Israeli, international, and LATAM stakeholders—also
+              Multilingual communication across Israeli, international, and LATAM stakeholders-also
               reflected in native RTL/LTR & trilingual software products.
             </p>
             <div className="mt-5 space-y-4">

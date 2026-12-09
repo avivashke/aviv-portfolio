@@ -1,4 +1,4 @@
-# Aviv Ashkenazi — Interactive CV & Engineering Portfolio
+# Aviv Ashkenazi - Interactive CV & Engineering Portfolio
 
 [![Live Site](https://img.shields.io/badge/Live%20Portfolio-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://aviv-ashkenazi-portfolio.avivashke95.workers.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)

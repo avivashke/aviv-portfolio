@@ -60,7 +60,7 @@ export const PROFILE = {
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
-    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle — discovery, technical demo, close, onboarding and retention — and I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. Hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript internal tools I ship end to end.',
+    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle: discovery, technical demo, close, onboarding and retention. I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. I am hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript tools, all inside the internal systems I built myself, not inside the ClaimAI product codebase.',
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
@@ -102,7 +102,7 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
     accent: 'amber',
     points: [
       'Author structured PRDs, feature specifications, and acceptance criteria from field feedback and UX behavior analysis',
-      'Own the development priority queue and sprint backlog—balancing business urgency with R&D delivery velocity',
+      'Own the development priority queue and sprint backlog-balancing business urgency with R&D delivery velocity',
       'Lead release verification and proactive feature rollouts to maximize adoption',
     ],
   },
@@ -131,7 +131,7 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
     subtitle: 'Reading code, debugging logs & DBs, and shipping end-to-end apps',
     accent: 'indigo',
     points: [
-      'Grounded coding & systems background—fluently read, review, and reason about production codebases and APIs',
+      'Grounded coding & systems background-fluently read, review, and reason about production codebases and APIs',
       'Investigate real production incidents directly via application/server logs (Kibana, Grafana) and SQL database queries',
       'Leverage modern AI-assisted engineering workflows to architect, deploy, and continuously maintain full end-to-end applications',
     ],
@@ -141,7 +141,7 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
 export const PROJECTS: Project[] = [
   {
     id: 'claimai-control-center',
-    name: 'ClaimAI Control Center — Flagship Project',
+    name: 'ClaimAI Control Center - Flagship Project',
     repoName: 'claimai-control-center-demo',
     tagline: 'My own build: the client management (CRM) and product management system a B2B insurtech team runs on every day',
     summary:
@@ -315,7 +315,7 @@ export const PROJECTS: Project[] = [
     repoName: 'diginomadmedellin',
     tagline: 'Trilingual (EN/ES/HE) verified expat services marketplace on Next.js 15 & Cloudflare D1',
     summary:
-      'A two-sided marketplace connecting international digital nomads and relocating expats with verified local service providers in Medellín, Colombia—featuring first-party D1 auth, escrow bookings, provider onboarding, admin KPIs, and Playwright E2E coverage.',
+      'A two-sided marketplace connecting international digital nomads and relocating expats with verified local service providers in Medellín, Colombia-featuring first-party D1 auth, escrow bookings, provider onboarding, admin KPIs, and Playwright E2E coverage.',
     category: 'Marketplaces & Commerce',
     year: '2026',
     featured: true,
@@ -418,7 +418,7 @@ export const PROJECTS: Project[] = [
     repoName: 'VS_Shifts',
     tagline: 'Bilingual workforce scheduling, labor compliance engine, auto-scheduler & Recharts payroll analytics',
     summary:
-      'Production-ready bilingual (EN/HE + RTL) workforce operations platform originally built for 24/7 technical support & NOC scheduling—featuring Team Matrix & Coverage Grid views, real-time overlap/min-rest/overtime/PTO compliance checks, one-click Auto-Scheduler, Shift Swaps & PTO approvals, live Recharts analytics, and formula-safe 3-sheet Excel payroll exports.',
+      'Production-ready bilingual (EN/HE + RTL) workforce operations platform originally built for 24/7 technical support & NOC scheduling-featuring Team Matrix & Coverage Grid views, real-time overlap/min-rest/overtime/PTO compliance checks, one-click Auto-Scheduler, Shift Swaps & PTO approvals, live Recharts analytics, and formula-safe 3-sheet Excel payroll exports.',
     category: 'SaaS & Operations',
     year: '2026',
     repoUrl: 'https://github.com/avivashke/VS_Shifts',
@@ -435,7 +435,7 @@ export const PROJECTS: Project[] = [
     architecture:
       'Code-split React 18 + Vite 6 SPA deployed on Cloudflare Workers Static Assets with a unit-tested scheduling/payroll engine, strict CSP headers, local-first JSON backup/restore, and full EN/HE RTL support.',
     impact:
-      'Originated from real 24/7 support-operations scheduling needs at VoiceSpin—upgraded into a live, unit-tested workforce intelligence platform.',
+      'Originated from real 24/7 support-operations scheduling needs at VoiceSpin-upgraded into a live, unit-tested workforce intelligence platform.',
   },
 ];
 
@@ -457,7 +457,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       {
         label: 'Automated Intake Without OAuth Dependencies',
         detail:
-          'Architected and shipped inbound email parsing on Mailgun and SendGrid JSON webhooks, removing the Google and Microsoft OAuth dependency that blocked intake and launch — at zero added licensing cost.',
+          'Architected and shipped inbound email parsing on Mailgun and SendGrid JSON webhooks, removing the Google and Microsoft OAuth dependency that blocked intake and launch - at zero added licensing cost.',
       },
       {
         label: 'OCR/Vision + LLM Claims Pipeline',
@@ -467,17 +467,17 @@ export const EXPERIENCE: ExperienceItem[] = [
       {
         label: 'Data-Driven Product Culture: OKRs & KPIs',
         detail:
-          'Defined the North Star metric, quarterly OKRs, and granular product KPIs — Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate — and drove Time-to-Resolution from 30 minutes to 2 minutes.',
+          'Defined the North Star metric, quarterly OKRs, and granular product KPIs - Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate - and drove Time-to-Resolution from 30 minutes to 2 minutes.',
       },
       {
         label: 'End-to-End B2B Lifecycle & GTM',
         detail:
-          'Own the full journey for insurance agencies, repair shops and enterprise decision-makers: technical product demos, solution scoping, pricing and terms, billing and collections, onboarding, and executive escalation — as the direct bridge between clients, R&D and the CEO.',
+          'Own the full journey for insurance agencies, repair shops and enterprise decision-makers: technical product demos, solution scoping, pricing and terms, billing and collections, onboarding, and executive escalation - as the direct bridge between clients, R&D and the CEO.',
       },
       {
         label: 'Internal Client & Product Management Systems',
         detail:
-          'Built from zero the internal systems the company now runs on — a client management system (CRM) and a product management system — shipped as ClaimAI Control Center and published in the portfolio: role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones.',
+          'Built from zero the internal systems the company now runs on - a client management system (CRM) and a product management system - shipped as ClaimAI Control Center and published in the portfolio: role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones.',
       },
     ],
   },
@@ -490,22 +490,22 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Taught a full school year of the government programming curriculum in schools in central Israel, then moved into business development: acquired two organizational clients and led delivery on both.',
     bullets: [
       {
-        label: 'Technical Instruction — One Full School Year',
+        label: 'Technical Instruction - One Full School Year',
         detail:
           'Delivered a full school year of the government programming curriculum in schools in central Israel, covering software development, system administration, and web applications, with custom interactive training materials for each class.',
       },
       {
-        label: 'B2B Client Acquisition — Two Clients Closed',
+        label: 'B2B Client Acquisition - Two Clients Closed',
         detail:
           'Prospected, pitched and closed two organizational clients: Future Project and ClaimAI. Both engagements started from my own outbound and discovery work.',
       },
       {
-        label: 'Future Project — University Preparation Center',
+        label: 'Future Project - University Preparation Center',
         detail:
           'Led end-to-end delivery of Future Project, a university-preparation center for refugee high-school graduates in south Tel Aviv: scope, curriculum, staffing and operations.',
       },
       {
-        label: 'ClaimAI — From Outsourced Engagement to Salaried Role',
+        label: 'ClaimAI - From Outsourced Engagement to Salaried Role',
         detail:
           'Placed at ClaimAI as an embedded Product Operations & Growth Lead. The engagement began as outsourcing through Pisga Cyber for six months and became a direct salaried role as Assistant to the CEO.',
       },
