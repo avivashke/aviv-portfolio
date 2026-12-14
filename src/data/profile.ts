@@ -37,6 +37,14 @@ export interface ExperienceItem {
   bullets: { label: string; detail: string }[];
 }
 
+export interface EarlierExperienceItem {
+  role: string;
+  organization: string;
+  location: string;
+  period: string;
+  detail: string;
+}
+
 export interface LeadershipPillar {
   title: string;
   subtitle: string;
@@ -47,24 +55,25 @@ export interface LeadershipPillar {
 export const PROFILE = {
   name: 'Aviv Ashkenazi',
   initials: 'AA',
-  headline: 'Technical Product & Operations Lead · B2B Growth, R&D Agenda & AI-Native Delivery',
-  shortTitle: 'Product Ops · B2B Growth · Technical Diagnostics',
+  headline: 'Product Operations & Growth Lead · B2B SaaS · GTM Systems & Revenue Analytics',
+  shortTitle: 'Product Ops · B2B SaaS · GTM & Analytics',
   location: 'Tel Aviv, Israel · Open to Global Remote',
-  availability: 'Open to Product Ops, Product Management, Solutions Engineering & Technical Delivery Roles',
+  availability: 'Open to Product Operations, Growth, Technical Product Management & GTM Systems Roles',
   email: 'avivashke95@gmail.com',
   phone: '+972-58-673-5953',
   phoneHref: 'tel:+972586735953',
   github: 'https://github.com/avivashke',
   githubHandle: '@avivashke',
+  linkedin: 'https://www.linkedin.com/in/aviv-ashkenazi-615661246',
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
-    'Business-driven Technical Product & Operations Lead bridging executive strategy, B2B sales & client acquisition, product specification (PRDs), and deep technical fluency. Grounded in a real coding and systems background, I fluently read and navigate production codebases, troubleshoot complex issues directly through system logs and SQL databases, and leverage modern AI-assisted workflows to architect, launch, and continuously maintain end-to-end cloud applications.',
+    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle: discovery, technical demo, close, onboarding and retention. I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. I am hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript tools, all inside the internal systems I built myself, not inside the ClaimAI product codebase.',
   metrics: [
-    { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
-    { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
-    { value: '11', label: 'End-to-End Shipped Apps', detail: 'AI-Assisted Delivery · 10 Live on Cloudflare' },
-    { value: 'DB+Logs', label: 'Hands-On Diagnostics', detail: 'Code Reading, SQL, Kibana & Grafana' },
+    { value: '30→2m', label: 'Time-to-Resolution', detail: 'North Star, Quarterly OKRs & Product KPIs' },
+    { value: '70–80%', label: 'Manual Handling Cut', detail: 'OCR/Vision + LLM Claims & Webhook Pipelines' },
+    { value: 'PRD V7', label: 'Product & R&D Owner', detail: 'RBAC, Omni-Channel Hub, BI & Sprint Backlog' },
+    { value: '11', label: 'End-to-End Shipped Apps', detail: 'GTM Systems & AI Apps · 10 Live on Cloudflare' },
   ],
   languages: [
     { name: 'Hebrew', level: 'Native', pct: 100 },
@@ -77,19 +86,25 @@ export const PROFILE = {
       title: 'Data Analytics Certification',
       institution: 'Elevation',
       status: 'In Progress',
-      focus: 'SQL analytics, data modeling, BI reporting, and business decision systems',
+      focus: 'SQL analytics, data modeling, BI reporting and business decision systems',
     },
     {
       title: 'System Administration & Mainframe Training',
       institution: 'Bluetech Education',
       status: '2024',
-      focus: 'Linux administration, networking, server diagnostics, and infrastructure operations',
+      focus: 'Linux administration, networking, server diagnostics and infrastructure operations',
     },
     {
       title: 'Capital Market Technical Analysis',
       institution: 'Ganalyst',
       status: 'Completed',
-      focus: 'Quantitative chart structure, market cycles, and risk-managed strategy design',
+      focus: 'Quantitative chart structure, market cycles and risk-managed strategy design',
+    },
+    {
+      title: 'Matriculation (Bagrut) with Extended Music Track',
+      institution: 'Ma’ale Shacharut, Yotvata',
+      status: 'Completed',
+      focus: 'Full Israeli matriculation (Bagrut) with extended music track',
     },
   ],
 };
@@ -97,42 +112,42 @@ export const PROFILE = {
 export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
   {
     title: 'Product Specification & R&D Agenda',
-    subtitle: 'Turning customer insights into prioritized engineering execution',
+    subtitle: 'PRD V7 authoring, RBAC, omni-channel design & prioritized engineering execution',
     accent: 'amber',
     points: [
-      'Author structured PRDs, feature specifications, and acceptance criteria from field feedback and UX behavior analysis',
-      'Own the development priority queue and sprint backlog—balancing business urgency with R&D delivery velocity',
-      'Lead release verification and proactive feature rollouts to maximize adoption',
+      'Authored ClaimAI CRM product specifications through PRD V7: RBAC permission matrix, omni-channel hub (WhatsApp, Email, VoIP), dynamic admin BI dashboards, and tiered pay-per-retrieval storage & retention models',
+      'Own the development priority queue and sprint backlog, aligning roadmap planning and release verification with commercial urgency',
+      'Conduct proactive UX and usage-behavior analysis to translate field feedback into clear engineering priorities',
     ],
   },
   {
-    title: 'Executive Partnering & Alignment',
-    subtitle: 'Bridging CEO vision, enterprise clients, and engineering',
+    title: 'Data, Product Analytics & OKRs',
+    subtitle: 'Connecting North Star metrics, quarterly OKRs & SQL analytics to revenue',
     accent: 'sky',
     points: [
-      'Serve as a trusted operational partner to the CEO on cross-functional strategy and execution',
-      'Translate commercial commitments and enterprise requirements directly into clear technical roadmaps',
-      'Coordinate security, IT, and integration reviews with client leadership and cybersecurity teams',
+      'Established the data-driven product function: North Star metric, quarterly OKRs, and product KPIs (Touchless Claims Rate, Time-to-Resolution, Workflow Completion Rate, LLM Summary Edit Rate)',
+      'Drove Time-to-Resolution from 30 minutes to 2 minutes and reduced manual claims handling time by 70%–80%',
+      'Hands-on SQL analytics, data modeling, and custom BI dashboards connecting product delivery directly to revenue',
     ],
   },
   {
-    title: 'B2B Sales & Client Acquisition',
-    subtitle: 'Driving revenue from first outreach through signed contracts',
+    title: 'Executive Partnering, B2B Sales & Customer Lifecycle (GTM)',
+    subtitle: 'Assistant to the CEO owning discovery, closing, onboarding & retention',
     accent: 'emerald',
     points: [
-      'Independently prospect, pitch, and acquire new organizational clients and strategic partnerships',
-      'Lead B2B discovery meetings, live technical pre-sales demos, and solution scoping',
-      'Own commercial negotiations, pricing/terms alignment, billing, and collections',
+      'Assistant to the CEO acting as the direct operational bridge between agencies, repair shops, enterprise buyers, R&D, and executive leadership',
+      'Own independent client acquisition, technical pre-sales demos, solution scoping, commercial negotiation, pricing/terms alignment, billing, and collections',
+      'Lead end-to-end account ownership, enterprise IT and cybersecurity integration reviews, onboarding/enablement, retention team leadership, and in-house lead-tracking infrastructure',
     ],
   },
   {
-    title: 'Technical Fluency, Diagnostics & AI-Assisted Delivery',
-    subtitle: 'Reading code, debugging logs & DBs, and shipping end-to-end apps',
+    title: 'Technical Diagnostics, Integrations & AI-Assisted Delivery',
+    subtitle: 'Production logs, SQL, webhook/OCR pipelines & internal React/TypeScript systems',
     accent: 'indigo',
     points: [
-      'Grounded coding & systems background—fluently read, review, and reason about production codebases and APIs',
-      'Investigate real production incidents directly via application/server logs (Kibana, Grafana) and SQL database queries',
-      'Leverage modern AI-assisted engineering workflows to architect, deploy, and continuously maintain full end-to-end applications',
+      'Read production code and investigate Tier-2/3 incidents via logs & SQL (Kibana, Grafana, JasperReports), Linux administration, and Asterisk VoIP PBX',
+      'Architected inbound email parsing on Mailgun and SendGrid JSON webhooks (zero added licensing cost) plus OCR/Vision + LLM document/intent classification and record-matching pipelines',
+      'Built and maintain internal React/TypeScript, Cloudflare Workers, and Google Workspace tools used daily by the team—outside the core ClaimAI product codebase',
     ],
   },
 ];
@@ -252,9 +267,9 @@ export const PROJECTS: Project[] = [
     id: 'claimai-control-center',
     name: 'ClaimAI Control Center',
     repoName: 'claimai-control-center-demo',
-    tagline: 'Unified B2B CRM, product delivery control center, AI studio & Google Workspace Apps Script demo',
+    tagline: 'Unified B2B CRM, role-based portals, delivery control layer & Google Workspace Apps Script demo',
     summary:
-      'Built for ClaimAI to unify B2B sales pipelines, 360° customer lifecycle tracking, a canonical System Status Registry with Irrelevant archive, Product Topic Catalog & Kanban boards, Google Calendar Eyal/Aviv classification, Weekly Product+No-Cases reporting, and synchronized Public Demo Google Sheets with complete Apps Script automation on 100% synthetic sample data.',
+      'Built from zero as the internal CRM and product management operating system ClaimAI runs on—combining role-based portals, B2B sales pipeline, a delivery control layer linking accounts to tickets, SLAs and release milestones, Google Calendar & Gmail sync, one-click WhatsApp messaging, automated client meeting booking, daily & weekly manager email reports, System Status Registry with Irrelevant archive, Product Topic Catalog, and synchronized Public Demo Google Sheets with full Apps Script automation on 100% synthetic data.',
     category: 'SaaS & Operations',
     year: '2026',
     featured: true,
@@ -267,15 +282,15 @@ export const PROJECTS: Project[] = [
     accentTo: '#f97316',
     stack: ['TypeScript', 'React 19', 'Vite', 'Tailwind CSS', 'Dexie (IndexedDB)', 'Cloudflare Workers & KV', 'Google Apps Script', 'SheetJS'],
     highlights: [
-      'System Status Registry auto-builds status tables & dedicated Irrelevant archive with pinned primary-name columns, bordered inline-edit cells & CRM status filter bar',
+      'Role-based portals, sales pipeline, and delivery control layer linking B2B accounts to tickets, SLAs, release milestones & a canonical System Status Registry (plus Irrelevant archive)',
+      'Automated Google Calendar & Gmail sync, Eyal/Aviv calendar classification, one-click WhatsApp messaging, automatic client meeting booking & daily/weekly manager email reports',
       'Sanitized 12-tab CRM & 9-tab Product Control Public Demo Google Sheets with downloadable/copyable Apps Script suite (Code.gs, webhook.gs, ProductControl.gs, appsscript.json)',
-      'Product Hub featuring Hebrew delivery states, 3D Topic Catalog cards, non-truncating module badges & Weekly Report generator covering Product + No-Cases rows',
-      'Keyboard-accessible CRM & table rows (Cmd/Ctrl+K, ArrowDown/Up, Enter), non-destructive merge defaults, Eyal/Aviv calendar classification & Vitest CI coverage',
+      'Product Hub featuring Hebrew delivery states, 3D Topic Catalog cards, keyboard-accessible inline-edit tables (Cmd/Ctrl+K, ArrowDown/Up) & Vitest CI coverage',
     ],
     architecture:
       'React 19 + TypeScript SPA hosted on Cloudflare Workers Static Assets with Dexie IndexedDB local-first storage, Worker/KV sync, and companion sanitized Google Sheets + container-bound Apps Script suite.',
     impact:
-      'Directly mirrors the live executive workflow uniting sales CRM, engineering backlog transparency, and Google Workspace spreadsheet automation.',
+      'Serves as the live daily CRM & product delivery operating system uniting B2B sales pipelines, R&D SLA accountability, and Google Workspace automation.',
   },
   {
     id: 'alta-capital',
@@ -438,38 +453,43 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: 'Business & Product Operations Lead',
+    role: 'Product Operations & Growth Lead · Assistant to the CEO',
     company: 'ClaimAI',
     period: '2026 – Present',
-    note: 'Tel Aviv, Israel · Outsourced strategic engagement via Pisga Cyber',
+    note: 'Tel Aviv, Israel · B2B Insurtech AI SaaS · Started as an outsourced engagement via Pisga Cyber (6 months); now a salaried employee',
     linkedProjectId: 'claimai-control-center',
     summary:
-      'Trusted operational partner to the CEO owning product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, and internal CRM architecture.',
+      'Building the operating system ClaimAI runs on—owning PRD V7 specifications, R&D priority queue, North Star & quarterly OKRs, full-lifecycle B2B growth, webhook/OCR pipelines, and the internal CRM & product control center.',
     bullets: [
       {
-        label: 'Product Specification & Development Agenda Ownership',
+        label: 'PRD V7 & Engineering Backlog Ownership',
         detail:
-          'Own the engineering priority queue and sprint backlog; conduct proactive UX and usage-behavior analysis to translate client needs into structured PRDs, feature specifications, and release priorities with R&D.',
+          'Authored the ClaimAI CRM product specification through PRD V7: an RBAC permission matrix, an omni-channel hub (WhatsApp, Email, VoIP), dynamic admin BI dashboards, and tiered pay-per-retrieval storage and retention models. Own the engineering priority queue and sprint backlog.',
       },
       {
-        label: 'Executive Partnering',
+        label: 'Zero-Cost Inbound Email Parsing on Mailgun & SendGrid',
         detail:
-          'Operate directly alongside the CEO as a trusted operational partner—aligning commercial goals, enterprise client commitments, and cross-functional engineering focus.',
+          'Architected and shipped inbound email parsing on Mailgun and SendGrid JSON webhooks, removing the Google and Microsoft OAuth dependency that blocked intake and launch—at zero added licensing cost.',
       },
       {
-        label: 'B2B Sales, Negotiation & Revenue Ownership',
+        label: 'OCR/Vision + LLM Claims Pipeline (70%–80% Time Cut)',
         detail:
-          'Lead B2B discovery meetings, technical pre-sales demos, commercial negotiations, pricing/terms alignment, growth email campaigns, and billing & collections to grow and protect revenue.',
+          'Engineered an OCR/Vision + LLM pipeline: document classification for appraiser reports, intent classification, claim status state-machine updates, and record matching by license plate, claim ID or phone. Manual claims handling time fell 70%–80%.',
       },
       {
-        label: 'Customer Relationships & Log/DB Troubleshooting',
+        label: 'Data-Driven Product Function & OKRs (30m → 2m TTR)',
         detail:
-          'Own the full client lifecycle—coordinating enterprise IT & cybersecurity integration reviews, hands-on onboarding, diagnosing issues directly via production logs and SQL databases, proactive feature rollouts, and training/managing the retention team.',
+          'Established the data-driven product function: North Star metric, quarterly OKRs, and KPIs (Touchless Claims Rate, Workflow Completion Rate, LLM Summary Edit Rate). Drove Time-to-Resolution from 30 minutes to 2 minutes.',
       },
       {
-        label: 'Internal CRM & AI-Assisted App Delivery',
+        label: 'End-to-End B2B Lifecycle & Executive Bridge',
         detail:
-          'Architected, shipped, and continuously maintain ClaimAI’s smart internal CRM & delivery control center (ClaimAI Control Center) alongside HubSpot/RevOps workflows unifying sales, onboarding, and R&D delivery.',
+          'Owned the end-to-end B2B lifecycle for agencies, repair shops and enterprise buyers: technical demos, scoping, pricing and terms, billing, onboarding, and executive escalation—the direct bridge between clients, R&D and the CEO.',
+      },
+      {
+        label: 'ClaimAI Control Center — Internal CRM & Delivery OS',
+        detail:
+          'Built from zero the internal client management system (CRM) and product management system the company now runs on—published as ClaimAI Control Center: role-based portals, sales pipeline, delivery control layer linking accounts to tickets, SLAs and release milestones, Google Calendar & Gmail sync, one-click WhatsApp, automated client meeting booking, and daily & weekly manager email reports.',
       },
     ],
   },
@@ -479,27 +499,27 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: '2023 – Present',
     note: 'Israel',
     summary:
-      'Independently driving B2B client acquisition and community projects alongside delivering hands-on programming, web development, and systems instruction.',
+      'Delivering the government programming curriculum in schools in central Israel while driving independent outbound B2B client acquisition, delivery leadership, and embedded operations placement.',
     bullets: [
       {
-        label: 'Independent Client Acquisition & Business Development',
+        label: 'Government Programming Curriculum Delivery',
         detail:
-          'Prospected, pitched, and acquired new organizational clients and partnerships—leading end-to-end project delivery including Future Project, a university-preparation center for refugee high-school graduates in South Tel Aviv.',
+          'Delivered a full school year of the government programming curriculum in schools in central Israel, covering software development, system administration and web applications, with custom interactive training materials for each class.',
       },
       {
-        label: 'Technical Curriculum & Systems Instruction',
+        label: 'Independent Outbound & Client Acquisition',
         detail:
-          'Instructed a government programming curriculum in schools covering software development, system administration, and web applications.',
+          'Acquired two organizational clients through independent outbound, discovery and pitching: Future Project and ClaimAI.',
       },
       {
-        label: 'Interactive Training & Enablement',
+        label: 'Future Project Delivery Leadership',
         detail:
-          'Created custom interactive training materials that translate complex architectural concepts and system workflows into hands-on exercises.',
+          'Led delivery of Future Project, a university-preparation center for refugee high-school graduates in south Tel Aviv—owning scope, curriculum, staffing and operations.',
       },
       {
-        label: 'Embedded Operations Leadership',
+        label: 'Embedded Placement → Direct ClaimAI Role',
         detail:
-          'Represent Pisga Cyber as an embedded Business & Product Operations Lead for ClaimAI.',
+          'Placed at ClaimAI as an embedded Product Operations & Growth Lead; the engagement began as outsourcing through Pisga Cyber for six months and became a direct salaried role as Assistant to the CEO.',
       },
     ],
   },
@@ -507,28 +527,28 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Technical Support Engineer',
     company: 'VoiceSpin',
     period: '2023 – 2024',
-    note: 'Tel Aviv, Israel · Concurrent with Pisga Cyber',
+    note: 'Tel Aviv, Israel',
     linkedProjectId: 'vs-shifts',
     summary:
-      'Tier-2/3 enterprise SQL & Linux/VoIP diagnostics, Kibana/Grafana monitoring, conversational AI bots, custom BI reporting, and B2B client onboarding.',
+      'Tier-2/3 enterprise SQL & Linux/VoIP diagnostics, Kibana and Grafana monitoring, conversational AI bots, automated Bash scripts, custom BI reporting, and B2B client onboarding.',
     bullets: [
       {
-        label: 'Enterprise SQL & Incident Investigation',
+        label: 'Tier-2/3 Incident, SQL, Kibana & Grafana Diagnostics',
         detail:
-          'Diagnosed complex Tier-2/3 technical and application incidents using SQL queries, deep log analysis, Kibana, and Grafana dashboards.',
+          'Diagnosed Tier-2/3 enterprise incidents using SQL queries, deep log analysis, Kibana and Grafana dashboards.',
       },
       {
-        label: 'Linux, Networking & Asterisk VoIP PBX',
+        label: 'Linux Production & Asterisk VoIP PBX Infrastructure',
         detail:
-          'Troubleshot Linux production environments, network/communications bottlenecks, and maintained Asterisk-based VoIP PBX infrastructure.',
+          'Troubleshot Linux production environments, network and communications bottlenecks, and Asterisk-based VoIP PBX infrastructure.',
       },
       {
-        label: 'AI Bots, BI Reporting & Bash Automation',
+        label: 'AI Bots, Bash Automation, JasperReports & VS Shifts',
         detail:
-          'Designed conversational AI bots, automated operational Bash scripts, built custom SQL/JasperReports customer dashboards, and created the VS Shifts scheduling app.',
+          'Designed conversational AI bots, automated operational Bash scripts, and custom SQL/JasperReports customer dashboards; builder of the VS Shifts scheduling platform from real 24/7 support-operations needs.',
       },
       {
-        label: 'B2B Technical Demos & Onboarding',
+        label: 'Enterprise Demos, Workshops & Onboarding',
         detail:
           'Delivered live architecture demos, technical orientation workshops, and onboarding for enterprise accounts.',
       },
@@ -540,56 +560,80 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: '2022 – 2023',
     note: 'Israel',
     summary:
-      'Directed web development architecture, system infrastructure, application performance, and digital workflows for a social-impact enterprise.',
+      'Led end-to-end web development, site performance optimization, operational infrastructure, and streamlined internal digital workflows for a social-impact enterprise.',
     bullets: [
       {
-        label: 'Web Architecture & Digital Presence',
+        label: 'Web Development & Operational Infrastructure',
         detail:
-          'Led end-to-end web development, site performance optimization, and operational infrastructure for the organization’s digital footprint.',
+          'Led end-to-end web development, site performance optimization and operational infrastructure for the organization’s digital footprint.',
       },
       {
-        label: 'Digital Operations & Workflow Management',
+        label: 'Internal Digital Workflows',
         detail:
-          'Streamlined internal digital workflows and stakeholder operations to support organizational growth.',
+          'Streamlined internal digital workflows for a social-impact enterprise.',
       },
     ],
   },
 ];
 
+export const EARLIER_EXPERIENCE: EarlierExperienceItem[] = [
+  {
+    role: 'Informal Education Instructor',
+    organization: 'Kibbutz Samar',
+    location: 'Israel',
+    period: '2016',
+    detail: 'Guided youth groups aged 13–18 in informal education programs at the kibbutz.',
+  },
+  {
+    role: 'Mentor for a Child with Behavioral Challenges',
+    organization: 'Ma’ale Shacharut, Yotvata',
+    location: 'Israel',
+    period: '2015',
+    detail: 'Mentored a child with behavioral difficulties in a school setting, following the service year.',
+  },
+  {
+    role: 'Gardening Club Instructor · Service Year',
+    organization: 'Havat VeAdam (Ecological Educational Farm)',
+    location: 'Israel',
+    period: '2014',
+    detail: 'Instructed gardening clubs at the farm and in elementary schools as part of a year of service.',
+  },
+];
+
 export const SKILL_GROUPS = [
   {
-    track: 'Product, Executive Ops & B2B Growth',
+    track: 'Product Operations, GTM & Revenue Analytics',
     accent: 'amber',
     categories: [
       {
         title: 'Product Specification & R&D Agenda',
-        items: ['PRD Authoring', 'Feature Characterization', 'Development Priority Queue', 'Sprint Backlog Ownership', 'UX & Usage Analytics', 'Roadmap Planning', 'Release Verification'],
+        items: ['PRD Authoring (through V7)', 'RBAC Permission Matrices', 'Omni-Channel Product Design', 'Priority Queue & Sprint Backlog', 'Roadmap & Release Verification', 'Proactive UX & Usage Analysis', 'Tiered Storage & Retention Models'],
       },
       {
-        title: 'Executive Partnering, Sales & Acquisition',
-        items: ['CEO Operational Partnering', 'B2B Pre-Sales & Demos', 'Commercial Negotiation', 'Deal Closing', 'Independent Client Acquisition', 'Strategic Partnerships', 'Billing & Collections'],
+        title: 'Data, Product Analytics & OKRs',
+        items: ['North Star Metric Design', 'Quarterly OKRs', 'Touchless Claims Rate', 'Time-to-Resolution (TTR)', 'Workflow Completion Rate', 'LLM Summary Edit Rate', 'SQL Analytics & Data Modeling', 'BI Dashboards & Reporting'],
       },
       {
-        title: 'Customer Lifecycle & RevOps',
-        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Retention Team Leadership', 'HubSpot & Custom CRM', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
+        title: 'Executive Partnering, B2B Sales & Customer Lifecycle',
+        items: ['Assistant to the CEO', 'Technical Pre-Sales & Demos', 'Solution Scoping & Deal Closing', 'Independent Client Acquisition', 'Pricing, Billing & Collections', 'Enterprise IT & Cyber Reviews', 'Onboarding & Retention Leadership', 'In-House GTM & Lead Tracking'],
       },
     ],
   },
   {
-    track: 'Technical Fluency, Diagnostics & AI-Assisted Delivery',
+    track: 'Technical Diagnostics, Integrations & AI-Assisted Delivery',
     accent: 'sky',
     categories: [
       {
-        title: 'Code Comprehension & Systems Foundation',
-        items: ['Reading & Auditing Production Code', 'TypeScript / JavaScript', 'React & Next.js', 'REST APIs & Webhooks', 'SQL Queries & Schema Analysis', 'Linux & Bash Scripting', 'Asterisk VoIP'],
+        title: 'Integrations, Webhooks & AI Pipelines',
+        items: ['Mailgun & SendGrid JSON Webhooks', 'Inbound Email Parsing', 'OCR/Vision + LLM Pipelines', 'Document & Intent Classification', 'State-Machine Claim Workflows', 'Google Calendar & Gmail Sync', 'WhatsApp & Auto-Booking Automation'],
       },
       {
-        title: 'Log, Database & Incident Troubleshooting',
-        items: ['Production Log Inspection', 'SQL Root-Cause Analysis', 'Kibana & Grafana', 'MySQL / SQLite / D1', 'IndexedDB (Dexie)', 'JasperReports', 'Tier-2/3 Technical Escalation'],
+        title: 'Technical Diagnostics & Systems',
+        items: ['Production Code Reading', 'Tier-2/3 Incident Investigation', 'SQL Queries & Root-Cause Analysis', 'Kibana & Grafana', 'JasperReports', 'Linux Administration & Bash', 'Asterisk VoIP PBX'],
       },
       {
-        title: 'AI-Assisted End-to-End App Delivery',
-        items: ['Spec-to-Production AI Workflows', 'Ongoing Iteration & Maintenance', 'Cloudflare Workers & Pages', 'Cloudflare D1 / R2 / KV / AI', 'Conversational AI Bots', 'Docker', 'Playwright & Vitest Verification'],
+        title: 'Internal Systems & AI-Assisted Delivery',
+        items: ['React & TypeScript', 'Cloudflare Workers, Pages & D1', 'REST APIs & Webhooks', 'Dexie (IndexedDB) & KV', 'Google Apps Script', 'Docker', 'Playwright & Vitest Verification'],
       },
     ],
   },

@@ -18,7 +18,7 @@ export function PrivacyStorageBanner({ onOpenPrivacy }: { onOpenPrivacy: () => v
 
   const save = (essentialOnly: boolean) => {
     try {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ essential: true, essentialOnly, updatedAt: '2026-12-04' }));
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ essential: true, essentialOnly, updatedAt: '2026-12-14' }));
     } catch { /* ignore */ }
     setDismissed(true);
   };
@@ -157,7 +157,7 @@ export function LegalComplianceModal({
                 <a href="mailto:avivashke95@gmail.com" className="text-sky-700 underline dark:text-sky-400">
                   avivashke95@gmail.com
                 </a>{' '}
-                · Response SLA: up to 5 business days. Last updated: 04.12.2026.
+                · Response SLA: up to 5 business days. Last updated: 14.12.2026.
               </p>
             </>
           )}
@@ -216,7 +216,7 @@ export function LegalComplianceModal({
                 <strong>תנאי שימוש:</strong> התכנים באתר מוצגים כמות שהם (AS-IS) לצורכי מידע ותקשורת מקצועית. השימוש
                 באתר כפוף לדיני מדינת ישראל בלבד, וסמכות השיפוט נתונה לבתי המשפט המוסמכים במחוז תל אביב-יפו.
               </p>
-              <p className="text-xs text-slate-600 dark:text-slate-400">Last updated: 04.12.2026</p>
+              <p className="text-xs text-slate-600 dark:text-slate-400">Last updated: 14.12.2026</p>
             </>
           )}
         </div>

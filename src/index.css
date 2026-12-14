@@ -26,8 +26,13 @@
 
 @media print {
   header,
+  footer,
+  .skip-link,
   .no-print {
     display: none !important;
+  }
+  main {
+    padding-bottom: 1.5rem !important;
   }
   body {
     background: #ffffff !important;

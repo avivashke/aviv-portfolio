@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { PROFILE, PROJECTS } from './profile';
+import { EARLIER_EXPERIENCE, EXPERIENCE, PROFILE, PROJECTS, SKILL_GROUPS } from './profile';
 
 describe('Portfolio Profile & Projects Integrity', () => {
   it('contains 11 unique projects with 10 live URLs matching PROFILE metrics', () => {
@@ -38,5 +38,19 @@ describe('Portfolio Profile & Projects Integrity', () => {
       expect(Array.isArray(p.standards)).toBe(true);
       expect((p.standards || []).length).toBeGreaterThan(0);
     }
+  });
+
+  it('aligns profile, experience, education, and skills with Cv_December', () => {
+    expect(PROFILE.headline).toContain('Product Operations & Growth Lead');
+    expect(PROFILE.linkedin).toBe('https://www.linkedin.com/in/aviv-ashkenazi-615661246');
+    expect(EXPERIENCE[0].company).toBe('ClaimAI');
+    expect(EXPERIENCE[0].role).toContain('Assistant to the CEO');
+    expect(EXPERIENCE[0].note).toContain('salaried');
+    expect(EARLIER_EXPERIENCE.length).toBe(3);
+    expect(PROFILE.education.length).toBe(4);
+    expect(PROFILE.education.some((e) => e.title.includes('Matriculation (Bagrut) with Extended Music Track'))).toBe(true);
+
+    const allSkills = SKILL_GROUPS.flatMap((g) => g.categories.flatMap((c) => c.items));
+    expect(allSkills.some((s) => /HubSpot|Monday\.com|Respond\.io/i.test(s))).toBe(false);
   });
 });

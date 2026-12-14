@@ -7,9 +7,9 @@
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers%20Static%20Assets-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/static-assets/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
-**Live Portfolio:** [aviv-ashkenazi-portfolio.avivashke95.workers.dev](https://aviv-ashkenazi-portfolio.avivashke95.workers.dev)
+**Live Portfolio:** [aviv-ashkenazi-portfolio.avivashke95.workers.dev](https://aviv-ashkenazi-portfolio.avivashke95.workers.dev) · **LinkedIn:** [linkedin.com/in/aviv-ashkenazi-615661246](https://www.linkedin.com/in/aviv-ashkenazi-615661246)
 
-Personal interactive resume and engineering portfolio showcasing 11 production full-stack, AI, and Cloudflare Edge applications (10 live on Cloudflare / custom domains) alongside complete career experience, dual-track capabilities, security/accessibility standards compliance, and downloadable PDF CV & Portfolio.
+Personal interactive resume and engineering portfolio for **Aviv Ashkenazi — Product Operations & Growth Lead · B2B SaaS · GTM Systems & Revenue Analytics**, showcasing 11 production full-stack, AI, and Cloudflare Edge applications (10 live on Cloudflare / custom domains) alongside complete career experience, dual-track capabilities, security/accessibility standards compliance, and downloadable PDF CV & Portfolio.
 
 ---
 
