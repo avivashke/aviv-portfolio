@@ -497,7 +497,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Programming & Systems Instructor · Business Development',
     company: 'Pisga Cyber',
     period: '2023 – Present',
-    note: 'Israel',
+    note: 'Israel · Started prior to VoiceSpin',
     summary:
       'Delivering the government programming curriculum in schools in central Israel while driving independent outbound B2B client acquisition, delivery leadership, and embedded operations placement.',
     bullets: [
@@ -527,7 +527,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Technical Support Engineer',
     company: 'VoiceSpin',
     period: '2023 – 2024',
-    note: 'Tel Aviv, Israel',
+    note: 'Tel Aviv, Israel · 8 months, concurrent with Pisga Cyber (started after Pisga Cyber)',
     linkedProjectId: 'vs-shifts',
     summary:
       'Tier-2/3 enterprise SQL & Linux/VoIP diagnostics, Kibana and Grafana monitoring, conversational AI bots, automated Bash scripts, custom BI reporting, and B2B client onboarding.',
@@ -555,22 +555,32 @@ export const EXPERIENCE: ExperienceItem[] = [
     ],
   },
   {
-    role: 'Web Development & Digital Operations',
+    role: 'Marketing Manager, Graphic Design, Web Ops & Vocational Instructor',
     company: 'Four Beat Association',
     period: '2022 – 2023',
-    note: 'Israel',
+    note: 'Israel · 6 months (prior to Pisga Cyber & VoiceSpin)',
     summary:
-      'Led end-to-end web development, site performance optimization, operational infrastructure, and streamlined internal digital workflows for a social-impact enterprise.',
+      'Led marketing, graphic design, web development, and digital operations for a social-impact enterprise while serving as a vocational instructor training adults on the autism spectrum in logistics, marketing, and product sales.',
     bullets: [
+      {
+        label: 'Marketing Management & Graphic Design',
+        detail:
+          'Led marketing strategy, promotional campaigns, and graphic design across digital and product channels to grow brand visibility and drive product sales.',
+      },
+      {
+        label: 'Vocational Training (Adults on the Autism Spectrum)',
+        detail:
+          'Trained and mentored adults on the autism spectrum in practical occupational workflows across logistics, marketing, and hands-on product sales.',
+      },
       {
         label: 'Web Development & Operational Infrastructure',
         detail:
-          'Led end-to-end web development, site performance optimization and operational infrastructure for the organization’s digital footprint.',
+          'Led end-to-end web development, site performance optimization, and operational infrastructure for the organization’s digital footprint.',
       },
       {
         label: 'Internal Digital Workflows',
         detail:
-          'Streamlined internal digital workflows for a social-impact enterprise.',
+          'Streamlined internal digital workflows across marketing, logistics, sales, and vocational training teams.',
       },
     ],
   },

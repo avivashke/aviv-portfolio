@@ -53,4 +53,26 @@ describe('Portfolio Profile & Projects Integrity', () => {
     const allSkills = SKILL_GROUPS.flatMap((g) => g.categories.flatMap((c) => c.items));
     expect(allSkills.some((s) => /HubSpot|Monday\.com|Respond\.io/i.test(s))).toBe(false);
   });
+
+  it('documents Four Beat Association marketing/vocational scope and Pisga Cyber / VoiceSpin chronology', () => {
+    const pisga = EXPERIENCE.find((e) => e.company === 'Pisga Cyber');
+    const voicespin = EXPERIENCE.find((e) => e.company === 'VoiceSpin');
+    const fourBeat = EXPERIENCE.find((e) => e.company === 'Four Beat Association');
+
+    expect(pisga?.note).toContain('Started prior to VoiceSpin');
+    expect(voicespin?.note).toContain('8 months');
+    expect(voicespin?.note).toContain('concurrent with Pisga Cyber');
+
+    expect(fourBeat?.role).toContain('Marketing');
+    expect(fourBeat?.role).toContain('Vocational');
+    expect(fourBeat?.note).toContain('6 months');
+    expect(fourBeat?.note).toContain('prior to Pisga Cyber & VoiceSpin');
+
+    const fourBeatText = `${fourBeat?.summary} ${(fourBeat?.bullets || []).map((b) => `${b.label} ${b.detail}`).join(' ')}`;
+    expect(fourBeatText).toContain('graphic design');
+    expect(fourBeatText).toContain('adults on the autism spectrum');
+    expect(fourBeatText).toContain('logistics');
+    expect(fourBeatText).toContain('marketing');
+    expect(fourBeatText).toContain('product sales');
+  });
 });
