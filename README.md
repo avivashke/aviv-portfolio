@@ -15,7 +15,7 @@ Personal interactive resume and engineering portfolio showcasing 10 production f
 
 ## Features
 
-- **Filterable & Searchable Project Showcase:** Explore all 10 public repositories (including `CiteSignal`, `Wan2GP Studio`, `Jobi AI`, `ClaimAI Control Center`, `Alta Capital`, `ColomBase`, `Guitar Pro`, `Quietfold`, `Esmeh`, and `VS Shifts`) with category tabs, live-only toggle, technology/keyword search, live Cloudflare links, and interactive Architecture & Case Study deep-dive modals.
+- **Filterable & Searchable Project Showcase:** Explore all 10 public repositories (including `CiteSignal`, `Wan2GP Studio`, `Jobi AI`, `ClaimAI Control Center`, `Alta Capital`, `ColomBase`, `Guitar Pro`, `Quietfold`, `Esmeh` (public demo showcase repo: `avivashke/Esmeh-showcase`), and `VS Shifts`) with category tabs, live-only toggle, technology/keyword search, live Cloudflare links, and interactive Architecture & Case Study deep-dive modals.
 - **Interactive Resume & Career Timeline:** Full career experience (ClaimAI, Pisga Cyber, VoiceSpin) linked directly to real shipped software (`ClaimAI Control Center`, `VS Shifts`), plus one-click **PDF CV Download**.
 - **Dual-Track Skills Matrix:** Highlights both Engineering / Cloudflare Edge depth and B2B Product & Customer Operations leadership.
 - **Dark & Light Themes + Print Ready:** Accessible high-contrast dark/light toggle with print stylesheet support.

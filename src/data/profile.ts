@@ -391,26 +391,27 @@ export const PROJECTS: Project[] = [
   {
     id: 'esmeh',
     name: 'Esmeh',
-    repoName: 'Esmeh',
-    tagline: 'Installable WebRTC pet-monitor PWA with talk-back & spectral distress detection',
+    repoName: 'Esmeh-showcase',
+    tagline: 'Home AI pet monitor: local YOLOv8 brain, dog visual profile & automatic voice deterrent',
     summary:
-      'Turns an old Android tablet into a 24/7 WebRTC home pet camera paired with iOS/Android viewer phones via one-scan QR pairing, two-way low-latency talk-back, adaptive bark/whine spectral alerts, and Cloudflare Durable Objects signaling.',
+      'Home monitoring system for one dog on the sofa. A local Python/FastAPI brain on the Asus PC runs YOLOv8 detection with a calibrated visual profile of Boyka the whippet, streams the tablet and room cameras to phones, and automatically plays voice recordings on the tablet when the dog enters the sofa zone. A React/Vite PWA serves the PC dashboard, the tablet camera + speaker mode, and two phone viewers in Hebrew and Spanish. The public repo is a demo showcase with no secrets and no path to the live home system.',
     category: 'Real-Time & Audio',
     year: '2026',
-    repoUrl: 'https://github.com/avivashke/Esmeh',
+    repoUrl: 'https://github.com/avivashke/Esmeh-showcase',
     accentFrom: '#14b8a6',
     accentTo: '#3b82f6',
-    stack: ['TypeScript', 'React 18', 'Vite PWA', 'WebRTC', 'Web Audio API', 'Cloudflare Durable Objects', 'Vitest'],
+    stack: ['TypeScript', 'React 18', 'Vite PWA', 'Python', 'FastAPI', 'Ultralytics YOLOv8', 'OpenCV', 'WebRTC', 'Web Audio API', 'SQLite', 'Cloudflare Tunnel', 'Cloudflare Access (Zero Trust)'],
     highlights: [
-      'Direct WebRTC peer-to-peer video/audio with optional Cloudflare Realtime TURN / Metered TURN relay for cellular CGNAT',
-      'Adaptive Web Audio spectral analyzer detects repeated barking, whining, and anomalies, triggering snapshot capture & ntfy.sh push alerts',
-      'AES-256-GCM encrypted QR pairing and stateful Cloudflare Durable Objects (RoomDO) signaling server',
-      'Remote controls for front/rear camera switching, speaker gain boost, battery monitoring, and OLED anti-burn-in mode',
+      'YOLOv8s detector with yolov8n fallback, a calibrated visual profile of one dog (brindle-whippet prior plus uploaded training photos) and a two-stage scan with zoom on the sofa zone at a 22% confidence threshold',
+      'Flicker-tolerant entry state machine (IDLE / CONFIRMING / ACTIVE) with off / once / sequence / loop playback modes, a chosen first recording and a sofa-zone or whole-frame trigger',
+      'Installable PWA with PC dashboard, tablet camera + speaker mode and phone viewers; one switch swaps between Aviv (Hebrew) and Yuli (Spanish) without reload and the installed app keeps its /start URL',
+      'Zero Trust access: per-device passwords (scrypt), HMAC-signed session cookies, one-time device invite links and QR, login audit log, rate limiting, server bound to 127.0.0.1 behind a Cloudflare Named Tunnel + Access (One-time PIN)',
+      'Public showcase repo serves a demo mode with synthetic data and no connection to the live home system',
     ],
     architecture:
-      'Installable Vite React PWA communicating with a Cloudflare Worker + SQLite-backed Durable Object (RoomDO) for room state and WebRTC signaling.',
+      'React/Vite PWA (PC dashboard, tablet, phone viewer) talking to a local Python/FastAPI brain with OpenCV + Ultralytics YOLOv8, a WebSocket state and audio channel, SQLite device auth, and a Cloudflare Named Tunnel protected by Cloudflare Access.',
     impact:
-      'Demonstrates real-time WebRTC networking, browser signal processing, cryptography, and stateful edge primitives.',
+      'Shows applied computer vision tuned to one real dog, real-time browser media, pragmatic local-first AI on home hardware, and production-minded Zero Trust access.',
   },
   {
     id: 'vs-shifts',
