@@ -332,15 +332,15 @@
 
   <div class="card">
     <div class="card-top">
-      <div><h3>Esmeh <span class="tag">DEMO</span></h3><div class="sub">Home AI pet monitor: local YOLOv8 brain, dog visual profile &amp; voice deterrent</div></div>
+      <div><h3>Esmeh <span class="tag">DEMO</span></h3><div class="sub">Home pet monitor: local YOLOv8 sofa-guard brain plus encrypted WebRTC tablet camera and two-way talk-back</div></div>
     </div>
-    <p>Home system that watches the dog on the sofa: a local Python/FastAPI brain on the home PC runs YOLOv8 detection with a calibrated visual profile of Boyka the whippet, streams tablet and room cameras to phones, and automatically plays voice recordings on the tablet when the dog enters the sofa zone. React/Vite PWA for PC dashboard, tablet camera + speaker and two phone viewers (Hebrew / Spanish).</p>
+    <p>Home pet monitoring system for one dog. A React/Vite PWA turns a spare Android tablet into a live WebRTC camera, microphone and speaker for phones, with low-latency two-way talk-back, adaptive barking and distress alerts, QR pairing and AES-256-GCM encrypted signaling through Cloudflare Durable Objects. A local Python/FastAPI brain on the home PC adds YOLOv8 dog detection with a calibrated visual profile and plays voice deterrent clips when the dog enters the sofa zone.</p>
     <ul>
-      <li>YOLOv8s with yolov8n fallback, two-stage zoomed scan on the sofa zone and a flicker-tolerant entry state machine with off / once / sequence / loop playback</li>
-      <li>Zero Trust access: per-device scrypt passwords, HMAC-signed session cookies, one-time invite links, rate limiting, 127.0.0.1 bind behind Cloudflare Named Tunnel + Access</li>
-      <li>Public demo showcase with synthetic data: github.com/avivashke/Esmeh-showcase</li>
+      <li>WebRTC tablet-to-phone live camera and audio, two-way push-to-talk, adaptive spectral distress detection with snapshots and ntfy.sh alerts, QR pairing with AES-256-GCM encrypted signaling through Cloudflare Durable Objects</li>
+      <li>Local YOLOv8s detector with yolov8n fallback, calibrated visual profile, zoomed sofa-zone scan, flicker-tolerant entry state machine with off / once / sequence / loop playback</li>
+      <li>Zero Trust access: per-device scrypt passwords, HMAC-signed session cookies, one-time invite links, rate limiting, 127.0.0.1 bind behind Cloudflare Named Tunnel + Access; public demo showcase with synthetic data: github.com/avivashke/Esmeh-showcase</li>
     </ul>
-    <div class="stack"><b>Stack:</b> TypeScript &middot; React 18 &middot; Vite PWA &middot; Python &middot; FastAPI &middot; Ultralytics YOLOv8 &middot; OpenCV &middot; WebRTC &middot; SQLite &middot; Cloudflare Tunnel &middot; Cloudflare Access</div>
+    <div class="stack"><b>Stack:</b> TypeScript &middot; React 18 &middot; Vite PWA &middot; Cloudflare Workers &middot; Durable Objects &middot; WebRTC &middot; AES-256-GCM &middot; Python &middot; FastAPI &middot; Ultralytics YOLOv8 &middot; OpenCV &middot; SQLite &middot; Cloudflare Named Tunnel &middot; Cloudflare Access</div>
   </div>
 
   <div class="foot"><div>Aviv Ashkenazi &nbsp;&middot;&nbsp; Product &amp; Business Operations Portfolio (Dec 2026)</div><div><b>aviv-ashkenazi-portfolio.avivashke95.workers.dev</b></div></div>

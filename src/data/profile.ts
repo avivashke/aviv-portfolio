@@ -60,7 +60,7 @@ export const PROFILE = {
   cvPdfPath: '/Aviv_Ashkenazi_CV.pdf',
   portfolioPdfPath: '/Aviv_Ashkenazi_Portfolio.pdf',
   summary:
-    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle: discovery, technical demo, close, onboarding and retention. I built the internal client and product management systems the team works in every day. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. I am hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript tools, all inside the internal systems I built myself, not inside the ClaimAI product codebase.',
+    'Product Operations & Growth Lead who builds the operating system a B2B company runs on. At ClaimAI (B2B insurtech AI SaaS) I own the full client lifecycle: discovery, technical demo, close, onboarding and retention. I built the internal client and product management systems the team works in every day. I manage and train a new team member on ClaimAI onboarding sessions, the internal CRM and customer success, and I delegate design tasks and run quality control on deliverables. I define the North Star metric, the quarterly OKRs and the product KPIs, then connect product delivery to revenue. I am hands-on with SQL, API and webhook integrations, production logs, and React/TypeScript tools, all inside the internal systems I built myself, not inside the ClaimAI product codebase.',
   metrics: [
     { value: 'E2E', label: 'B2B Sales → Retention', detail: 'Discovery, Closing, Delivery & CS' },
     { value: 'R&D', label: 'Product & Backlog Owner', detail: 'PRDs, UX Analysis & Priority Queue' },
@@ -124,6 +124,15 @@ export const LEADERSHIP_PILLARS: LeadershipPillar[] = [
       'Independently prospect, pitch, and acquire new organizational clients and strategic partnerships',
       'Lead B2B discovery meetings, live technical pre-sales demos, and solution scoping',
       'Own commercial negotiations, pricing/terms alignment, billing, and collections',
+    ],
+  },
+  {
+    title: 'Team Leadership, Training & Quality Control',
+    subtitle: 'Onboarding a new team member and owning delivery quality',
+    accent: 'emerald',
+    points: [
+      'Manage one new team member end to end: train her on ClaimAI customer onboarding sessions, the internal CRM and daily customer success work',
+      'Delegate design tasks and run quality control on every deliverable before it reaches clients',
     ],
   },
   {
@@ -392,26 +401,26 @@ export const PROJECTS: Project[] = [
     id: 'esmeh',
     name: 'Esmeh',
     repoName: 'Esmeh-showcase',
-    tagline: 'Home AI pet monitor: local YOLOv8 brain, dog visual profile & automatic voice deterrent',
+    tagline: 'Home pet monitor: local YOLOv8 sofa-guard brain plus encrypted WebRTC tablet camera and two-way talk-back',
     summary:
-      'Home monitoring system for one dog on the sofa. A local Python/FastAPI brain on the Asus PC runs YOLOv8 detection with a calibrated visual profile of Boyka the whippet, streams the tablet and room cameras to phones, and automatically plays voice recordings on the tablet when the dog enters the sofa zone. A React/Vite PWA serves the PC dashboard, the tablet camera + speaker mode, and two phone viewers in Hebrew and Spanish. The public repo is a demo showcase with no secrets and no path to the live home system.',
+      'Home pet monitoring system for one dog. A React/Vite PWA turns a spare Android tablet into a live WebRTC camera, microphone and speaker for phones, with low-latency two-way talk-back, adaptive barking and distress alerts, QR pairing and AES-256-GCM encrypted signaling through Cloudflare Durable Objects. A local Python/FastAPI brain on the home PC adds YOLOv8 dog detection with a calibrated visual profile, streams tablet and room cameras, and plays voice deterrent clips when the dog enters the sofa zone. Zero Trust access uses per-device scrypt passwords, HMAC-signed session cookies, one-time invites and a loopback-only server behind a Cloudflare Named Tunnel and Access. The public repo is a sanitized demo showcase with synthetic data and no path to the live home system.',
     category: 'Real-Time & Audio',
     year: '2026',
     repoUrl: 'https://github.com/avivashke/Esmeh-showcase',
     accentFrom: '#14b8a6',
     accentTo: '#3b82f6',
-    stack: ['TypeScript', 'React 18', 'Vite PWA', 'Python', 'FastAPI', 'Ultralytics YOLOv8', 'OpenCV', 'WebRTC', 'Web Audio API', 'SQLite', 'Cloudflare Tunnel', 'Cloudflare Access (Zero Trust)'],
+    stack: ['TypeScript', 'React 18', 'Vite PWA', 'Cloudflare Workers', 'Durable Objects', 'WebRTC', 'Web Audio API', 'AES-256-GCM', 'ntfy.sh', 'Python', 'FastAPI', 'Ultralytics YOLOv8', 'OpenCV', 'SQLite', 'Cloudflare Named Tunnel', 'Cloudflare Access (Zero Trust)'],
     highlights: [
-      'YOLOv8s detector with yolov8n fallback, a calibrated visual profile of one dog (brindle-whippet prior plus uploaded training photos) and a two-stage scan with zoom on the sofa zone at a 22% confidence threshold',
-      'Flicker-tolerant entry state machine (IDLE / CONFIRMING / ACTIVE) with off / once / sequence / loop playback modes, a chosen first recording and a sofa-zone or whole-frame trigger',
-      'Installable PWA with PC dashboard, tablet camera + speaker mode and phone viewers; one switch swaps between Aviv (Hebrew) and Yuli (Spanish) without reload and the installed app keeps its /start URL',
-      'Zero Trust access: per-device passwords (scrypt), HMAC-signed session cookies, one-time device invite links and QR, login audit log, rate limiting, server bound to 127.0.0.1 behind a Cloudflare Named Tunnel + Access (One-time PIN)',
-      'Public showcase repo serves a demo mode with synthetic data and no connection to the live home system',
+      'WebRTC tablet-to-phone live camera and audio with two-way push-to-talk, software gain boost, and optional Cloudflare Realtime TURN or Metered TURN relay for cellular networks',
+      'Adaptive spectral distress detection for barking, whining and unusual noise spikes, snapshot capture and ntfy.sh push alerts; QR pairing with PBKDF2-SHA256 + AES-256-GCM encrypted signaling through Cloudflare Durable Objects',
+      'Local YOLOv8s detector with yolov8n fallback, calibrated visual profile of one dog, zoomed sofa-zone scan, and a flicker-tolerant entry state machine with off / once / sequence / loop playback',
+      'Installable trilingual PWA (Hebrew / Spanish / English) for PC dashboard, tablet camera + speaker mode and phone viewers; one switch changes language without reload',
+      'Zero Trust access: per-device scrypt passwords, HMAC-signed session cookies, one-time device invite links and QR, login audit log, rate limiting, loopback-only server behind Cloudflare Named Tunnel + Access (One-time PIN); public showcase runs demo mode with synthetic data',
     ],
     architecture:
-      'React/Vite PWA (PC dashboard, tablet, phone viewer) talking to a local Python/FastAPI brain with OpenCV + Ultralytics YOLOv8, a WebSocket state and audio channel, SQLite device auth, and a Cloudflare Named Tunnel protected by Cloudflare Access.',
+      'React/Vite PWA for PC dashboard, tablet camera/speaker and phone viewers; Cloudflare Workers + Durable Objects for encrypted WebRTC signaling, TURN relay and snapshot alerts; local Python/FastAPI brain with OpenCV + Ultralytics YOLOv8, WebSocket state and audio, and SQLite device auth behind a Cloudflare Named Tunnel protected by Access.',
     impact:
-      'Shows applied computer vision tuned to one real dog, real-time browser media, pragmatic local-first AI on home hardware, and production-minded Zero Trust access.',
+      'Shows real-time browser media, applied computer vision tuned to one dog, local-first AI on home hardware, and production-minded Zero Trust access.',
   },
   {
     id: 'vs-shifts',
