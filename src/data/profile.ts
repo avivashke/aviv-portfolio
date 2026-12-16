@@ -448,7 +448,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     note: 'Tel Aviv, Israel · Started as an outsourced engagement via Pisga Cyber (6 months); now a salaried employee',
     linkedProjectId: 'claimai-control-center',
     summary:
-      'Assistant to the CEO and owner of product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, and the internal client and product management systems.',
+      'Assistant to the CEO and owner of product specification (PRDs), the engineering development agenda, B2B commercial growth, end-to-end customer relationships, the internal client and product management systems, and one direct team member.',
     bullets: [
       {
         label: 'Product Specification & Development Agenda Ownership',
@@ -479,6 +479,11 @@ export const EXPERIENCE: ExperienceItem[] = [
         label: 'Internal Client & Product Management Systems',
         detail:
           'Built from zero the internal systems the company now runs on - a client management system (CRM) and a product management system - shipped as ClaimAI Control Center and published in the portfolio: role-based portals, sales pipeline, and a delivery control layer linking accounts to tickets, SLAs and release milestones.',
+      },
+      {
+        label: 'Team Leadership, Training & Quality Control',
+        detail:
+          'Manage a new team member end to end: trained her to deliver customer onboarding sessions on the ClaimAI platform, operate the internal CRM I built, and run day-to-day customer success work; delegated design tasks and ran quality control on every deliverable.',
       },
     ],
   },
@@ -580,7 +585,7 @@ export const SKILL_GROUPS = [
       },
       {
         title: 'Customer Lifecycle & RevOps',
-        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Retention Team Leadership', 'Custom CRM & Product Management Systems', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
+        items: ['End-to-End Account Ownership', 'Enterprise IT & Cyber Alignment', 'Team Leadership & New-Hire Training', 'Design Delegation & QA', 'Custom CRM & Product Management Systems', 'Monday.com / Respond.io', 'Kibana / Grafana / JasperReports'],
       },
     ],
   },
